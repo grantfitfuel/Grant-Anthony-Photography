@@ -126,6 +126,8 @@ def parse_books(page):
             "out": out,
             "status": "Out now" if out else re.sub(r"\s+", " ", text_of(status_html.replace("</small>", "</small> "))),
             "fiction": nf_at < 0 or m.start() < nf_at,
+            # "Planned" books (On the desk) show only a cover and title; they get no page of their own
+            "planned": re.search(r'class="status[^"]*\bplanned\b', body) is not None,
         }
         b["byline"] = "Grant C Anthony" if b["fiction"] else "G C Anthony"
         b["cover"] = b["cover"].split("?")[0]
@@ -338,7 +340,7 @@ def book_page(b, all_books, posts, style, book_notes=(), promos=(), copies=()):
         read += ('<section class="read wrap"><span class="label">Notes</span><h2>Read more</h2><div class="nlist">'
                  + "".join(note_link(n) for n in book_notes) + "</div></section>")
 
-    same =[o for o in all_books if o["slug"] != b["slug"] and o["fiction"] == b["fiction"]]
+    same = [o for o in all_books if o["slug"] != b["slug"] and o["fiction"] == b["fiction"] and not o["planned"]]
     more = '<section class="more wrap"><span class="label">More by ' + esc(b["byline"]) + '</span><h2>Other books</h2><div class="row">' + "".join(
         f'<a href="{o["slug"]}/"><img src="{esc(o["cover"])}" alt="Cover of {esc(o["title"])}" width="200" height="300" loading="lazy"><span>{esc(o["title"])}</span></a>'
         for o in same) + "</div></section>"
@@ -420,6 +422,16 @@ def build_books(changed):
     running = [(pr, promo_book(pr, books, posts)) for pr in active_promos(posts)]
     open_copies = [(rc, promo_book(rc, books, posts)) for rc in active_review_copies(posts)]
     for b in books:
+        if b["planned"]:
+            gone = f"books/{b['slug']}/index.html"
+            if os.path.exists(os.path.join(ROOT, gone)):
+                os.remove(os.path.join(ROOT, gone))
+                try:
+                    os.rmdir(os.path.join(ROOT, "books", b["slug"]))
+                except OSError:
+                    pass
+                changed.append(gone + " (removed: planned)")
+            continue
         mine = [n for n in notes if n["book"] is b]
         offers = [pr for pr, pb in running if pb is b]
         copies = [rc for rc, rb in open_copies if rb is b]
@@ -917,6 +929,7 @@ def build_sitemap(books, notes, photos, changed, lessons=()):
         return x + "  </url>\n"
 
     urls.append(u(SITE + "/", [(f'{SITE}/{p["file"]}', p.get("title", "")) for p in photos], newest or None, "weekly", "1.0"))
+    books = [b for b in books if not b["planned"]]
     urls.append(u(BOOKS, [(BOOKS + b["cover_large"], b["title"]) for b in books], None, "weekly", "0.9"))
     for b in books:
         urls.append(u(BOOKS + b["slug"] + "/", [(BOOKS + b["cover_large"], b["title"])], None, "monthly", "0.8"))
