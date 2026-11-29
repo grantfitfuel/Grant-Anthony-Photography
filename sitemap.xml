@@ -235,42 +235,6 @@
       <image:title>Pentimento</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/cable-large.jpg</image:loc>
-      <image:title>The Cable and the Quiet</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/inherited-large.jpg</image:loc>
-      <image:title>Inherited</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/underpainting-large.jpg</image:loc>
-      <image:title>Underpainting</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/clarity-large.jpg</image:loc>
-      <image:title>Clarity</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/roots-large.jpg</image:loc>
-      <image:title>The Roots That Breathe</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/deep-large.jpg</image:loc>
-      <image:title>The Deep That Listens</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/veilborn-large.jpg</image:loc>
-      <image:title>Echoes of the Shattered</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/veilborn2-large.jpg</image:loc>
-      <image:title>Cradle&#x27;s Veil</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/veilborn3-large.jpg</image:loc>
-      <image:title>When Realms Become One</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://grantanthony.co.uk/books/covers/noisy-large.jpg</image:loc>
       <image:title>The Noisy Mind</image:title>
     </image:image>
@@ -308,87 +272,6 @@
     <image:image>
       <image:loc>https://grantanthony.co.uk/books/covers/pentimento-large.jpg</image:loc>
       <image:title>Pentimento</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/the-cable-and-the-quiet/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/cable-large.jpg</image:loc>
-      <image:title>The Cable and the Quiet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/inherited/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/inherited-large.jpg</image:loc>
-      <image:title>Inherited</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/underpainting/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/underpainting-large.jpg</image:loc>
-      <image:title>Underpainting</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/clarity/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/clarity-large.jpg</image:loc>
-      <image:title>Clarity</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/the-roots-that-breathe/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/roots-large.jpg</image:loc>
-      <image:title>The Roots That Breathe</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/the-deep-that-listens/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/deep-large.jpg</image:loc>
-      <image:title>The Deep That Listens</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/echoes-of-the-shattered/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/veilborn-large.jpg</image:loc>
-      <image:title>Echoes of the Shattered</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/cradles-veil/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/veilborn2-large.jpg</image:loc>
-      <image:title>Cradle&#x27;s Veil</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://grantanthony.co.uk/books/when-realms-become-one/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://grantanthony.co.uk/books/covers/veilborn3-large.jpg</image:loc>
-      <image:title>When Realms Become One</image:title>
     </image:image>
   </url>
   <url>
