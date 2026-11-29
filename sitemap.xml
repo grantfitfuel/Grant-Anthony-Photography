@@ -303,8 +303,14 @@
   </url>
   <url>
     <loc>https://grantanthony.co.uk/books/notes/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/books/notes/when-scotland-cancelled-christmas/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
