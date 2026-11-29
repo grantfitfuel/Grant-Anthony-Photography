@@ -69,6 +69,4 @@ An underpainting is the base a painter lays down before anything else, often in 
 
 Dr Alec Muir, at the centre of [*Pentimento*](pentimento/), authenticates paintings. He has spent his life looking for the changes of mind under a surface. Nobody in Scotland is better at seeing what lies beneath. And nobody has worked harder to keep anyone from looking beneath his. The book takes the word at its meaning: the past doesn’t stay buried. It shows through.
 
-[*Underpainting*](underpainting/), the second book, takes the other word. In it, a woman clearing her late father’s house in Milngavie takes down the portrait that has hung on his stairs all her life, the grey lady, and starts asking who she was.
-
-Beneath the grey lady is another woman. Someone has spent a very long time making sure nobody saw her.
+*Underpainting*, the second book, takes the other word.
