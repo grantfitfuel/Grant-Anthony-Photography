@@ -1595,7 +1595,7 @@
       "question": "Which side of the Angel do you think photographs best?",
       "lesson": "abstract",
       "tags": "#angelofthenorth #gateshead #antonygormley #northeastengland #photographyguide",
-      "approved": false
+      "approved": true
     },
     {
       "id": "f22-myth",
@@ -1657,7 +1657,7 @@
       "question": "Where will you spend the shortest day with a camera?",
       "lesson": "reading-the-light",
       "tags": "#wintersolstice #shortestday #photochallenge #winterlight #scotland",
-      "approved": false
+      "approved": true
     },
     {
       "id": "photo-of-the-year",
@@ -1686,7 +1686,7 @@
       "question": "Which one photograph from your year would you keep, and why?",
       "lesson": null,
       "tags": "#photooftheyear #yearinreview #photographycommunity #streetphotography #newyork",
-      "approved": false
+      "approved": true
     },
     {
       "id": "print-size",
@@ -1719,7 +1719,7 @@
       "question": "When did you last print one of your photographs?",
       "lesson": "exporting",
       "tags": "#printyourphotos #photoprint #photographytips #learnphotography #hamburg",
-      "approved": false
+      "approved": true
     },
     {
       "id": "green-staircase-settings",
@@ -1752,7 +1752,7 @@
       "question": "What is the longest exposure you have taken indoors?",
       "lesson": "long-exposure",
       "tags": "#longexposure #architecturephotography #staircase #hamburg #camerasettings",
-      "approved": false
+      "approved": true
     },
     {
       "id": "watermark-question",
@@ -1784,7 +1784,7 @@
       "question": "Do you watermark your photographs, and has it ever made a difference?",
       "lesson": "exporting",
       "tags": "#watermark #photocopyright #photographycommunity #photographers #newyorkcity",
-      "approved": false
+      "approved": true
     }
   ],
   "series": "Light, explained"
