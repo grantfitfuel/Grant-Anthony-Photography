@@ -1530,7 +1530,7 @@
       "question": "Which bright scene has caught your camera out?",
       "lesson": "exposure-triangle",
       "tags": "#exposure #exposurecompensation #photographytips #learnphotography #deadvlei",
-      "approved": false
+      "approved": true
     },
     {
       "id": "christmas-lights",
@@ -1560,7 +1560,7 @@
       "question": "Which city do you most like to photograph after dark?",
       "lesson": "night-and-blue-hour",
       "tags": "#nightphotography #citylights #bluehour #hamburg #photographytips",
-      "approved": false
+      "approved": true
     },
     {
       "id": "guide-angel-of-the-north",
@@ -1624,7 +1624,7 @@
       "question": "Which aperture do you reach for first in a landscape?",
       "lesson": "exposure-triangle",
       "tags": "#aperture #landscapephotography #photographytips #learnphotography #glasgow",
-      "approved": false
+      "approved": true
     },
     {
       "id": "challenge-shortest-day",
