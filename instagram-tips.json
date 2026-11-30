@@ -1508,11 +1508,11 @@
       "type": "tip",
       "photo": "bleached",
       "kicker": "Exposure",
-      "title": "Why snow comes out grey",
+      "title": "Why white comes out grey",
       "slides": [
         {
           "h": "The meter's guess",
-          "t": "Your camera's meter assumes the scene averages out to a mid-tone. Point it at snow, frost or white sand and it darkens everything to match, so bright white turns a dull grey."
+          "t": "Your camera's meter assumes the scene averages out to a mid-tone. Point it at snow, white sand or a pale clay pan and it darkens everything to match, so bright white turns a dull grey."
         },
         {
           "h": "The fix",
@@ -1527,21 +1527,21 @@
           "t": "Take the meter's reading, then give one or two stops more light than it suggests. If the light is steady, set it once and leave it while you work."
         }
       ],
-      "question": "Has snow or a bright beach ever caught your camera out?",
+      "question": "Which bright scene has caught your camera out?",
       "lesson": "exposure-triangle",
-      "tags": "#snowphotography #winterphotography #exposure #photographytips #learnphotography",
+      "tags": "#exposure #exposurecompensation #photographytips #learnphotography #deadvlei",
       "approved": false
     },
     {
       "id": "christmas-lights",
       "type": "tip",
-      "photo": "rings",
+      "photo": "ericusspitze-blue-hour",
       "kicker": "Night",
-      "title": "Photographing Christmas lights",
+      "title": "City lights after dark",
       "slides": [
         {
           "h": "Go early, not late",
-          "t": "The best time is blue hour, about 20 to 40 minutes after sunset, while the sky still has colour. In Glasgow in mid-December the sun sets at about quarter to four, so it comes early."
+          "t": "Go out at blue hour, about 20 to 40 minutes after sunset, while the sky still has colour to balance the lit windows. In Glasgow in mid-December the sun sets at about quarter to four, so it comes early."
         },
         {
           "h": "Settings to start",
@@ -1557,9 +1557,9 @@
           "t": "For blurred discs, put the lights well behind your subject, use the widest aperture and a longer focal length, and focus close. The further the lights are from the point of focus, the bigger the circles."
         }
       ],
-      "question": "Where are the best Christmas lights near you?",
+      "question": "Which city do you most like to photograph after dark?",
       "lesson": "night-and-blue-hour",
-      "tags": "#christmaslights #nightphotography #bluehour #bokeh #photographytips",
+      "tags": "#nightphotography #citylights #bluehour #hamburg #photographytips",
       "approved": false
     },
     {
@@ -1602,7 +1602,7 @@
       "type": "myth",
       "photo": "the-caledonian-railway-bridge-muzxyqihvnu",
       "kicker": "Myth",
-      "title": "f/22 is the sharpest setting",
+      "title": "Why f/22 makes photos softer",
       "slides": [
         {
           "h": "The truth",
