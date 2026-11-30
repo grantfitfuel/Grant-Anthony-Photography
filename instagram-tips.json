@@ -1502,6 +1502,289 @@
       "lesson": null,
       "tags": "#photographytips #photographycommunity #learnphotography #deadvlei #namibia",
       "approved": true
+    },
+    {
+      "id": "snow-comes-out-grey",
+      "type": "tip",
+      "photo": "bleached",
+      "kicker": "Exposure",
+      "title": "Why snow comes out grey",
+      "slides": [
+        {
+          "h": "The meter's guess",
+          "t": "Your camera's meter assumes the scene averages out to a mid-tone. Point it at snow, frost or white sand and it darkens everything to match, so bright white turns a dull grey."
+        },
+        {
+          "h": "The fix",
+          "points": [
+            "Dial in +1 to +2 stops of exposure compensation",
+            "Turn on the highlight warning and stop just before the white flashes",
+            "Dark scenes fool it the other way: try -1 stop"
+          ]
+        },
+        {
+          "h": "In manual",
+          "t": "Take the meter's reading, then give one or two stops more light than it suggests. If the light is steady, set it once and leave it while you work."
+        }
+      ],
+      "question": "Has snow or a bright beach ever caught your camera out?",
+      "lesson": "exposure-triangle",
+      "tags": "#snowphotography #winterphotography #exposure #photographytips #learnphotography",
+      "approved": false
+    },
+    {
+      "id": "christmas-lights",
+      "type": "tip",
+      "photo": "rings",
+      "kicker": "Night",
+      "title": "Photographing Christmas lights",
+      "slides": [
+        {
+          "h": "Go early, not late",
+          "t": "The best time is blue hour, about 20 to 40 minutes after sunset, while the sky still has colour. In Glasgow in mid-December the sun sets at about quarter to four, so it comes early."
+        },
+        {
+          "h": "Settings to start",
+          "points": [
+            "On a tripod: ISO 100, f/8, a few seconds",
+            "Handheld: widest aperture, ISO 1600 to 3200, 1/60 s or faster",
+            "f/11 to f/16 turns bright points into stars",
+            "Shoot RAW: LED colours vary, so set white balance later"
+          ]
+        },
+        {
+          "h": "Soft circles of light",
+          "t": "For blurred discs, put the lights well behind your subject, use the widest aperture and a longer focal length, and focus close. The further the lights are from the point of focus, the bigger the circles."
+        }
+      ],
+      "question": "Where are the best Christmas lights near you?",
+      "lesson": "night-and-blue-hour",
+      "tags": "#christmaslights #nightphotography #bluehour #bokeh #photographytips",
+      "approved": false
+    },
+    {
+      "id": "guide-angel-of-the-north",
+      "type": "tip",
+      "photo": "angel",
+      "kicker": "Place guide",
+      "title": "Photographing the Angel of the North",
+      "slides": [
+        {
+          "h": "What it is",
+          "t": "Antony Gormley's steel sculpture on a hill at Low Eighton, Gateshead, beside the A1 and A167. Put up in February 1998, it stands 20 metres tall, with wings 54 metres across angled 3.5 degrees forward."
+        },
+        {
+          "h": "Where to look",
+          "points": [
+            "Walk right round it: the wings change shape from every side",
+            "Get low and close, and the wings tower overhead",
+            "Go closer still for the ribbed, weathered steel",
+            "Step back with a long lens to set it against cloud"
+          ]
+        },
+        {
+          "h": "Plan your visit",
+          "points": [
+            "Free and open 24 hours; no toilets on site",
+            "Car park on Durham Road, NE9 7TY: 26 spaces, 4 disabled bays",
+            "Bus 21 from Newcastle Eldon Square or Gateshead Interchange",
+            "It faces south, so the low winter sun lights the front"
+          ]
+        }
+      ],
+      "question": "Which side of the Angel do you think photographs best?",
+      "lesson": "abstract",
+      "tags": "#angelofthenorth #gateshead #antonygormley #northeastengland #photographyguide",
+      "approved": false
+    },
+    {
+      "id": "f22-myth",
+      "type": "myth",
+      "photo": "the-caledonian-railway-bridge-muzxyqihvnu",
+      "kicker": "Myth",
+      "title": "f/22 is the sharpest setting",
+      "slides": [
+        {
+          "h": "The truth",
+          "t": "f/22 gives the most depth of field, not the most detail. Most lenses are at their sharpest somewhere around f/5.6 to f/8."
+        },
+        {
+          "h": "Why: diffraction",
+          "t": "Light spreads slightly as it passes through a small opening. Close the aperture far enough and every point blurs a little. High resolution sensors, with smaller pixels, show it sooner."
+        },
+        {
+          "h": "What to do",
+          "points": [
+            "f/8 to f/11 covers most landscapes",
+            "Focus carefully instead of closing down just in case",
+            "Save f/16 and beyond for when you need the depth, and accept a little softness"
+          ]
+        }
+      ],
+      "question": "Which aperture do you reach for first in a landscape?",
+      "lesson": "exposure-triangle",
+      "tags": "#aperture #landscapephotography #photographytips #learnphotography #glasgow",
+      "approved": false
+    },
+    {
+      "id": "challenge-shortest-day",
+      "type": "challenge",
+      "photo": "loch-maree-muzx0s79fsh",
+      "kicker": "Weekly challenge",
+      "title": "The shortest day, start to finish",
+      "slides": [
+        {
+          "h": "The rules",
+          "points": [
+            "Pick Monday 21 December, the winter solstice",
+            "Photograph one place or subject at sunrise, midday and sunset",
+            "Bonus: one frame every hour in between"
+          ]
+        },
+        {
+          "h": "Why it works",
+          "t": "In Glasgow the sun rises at about quarter to nine and sets before four, and at midday it climbs only about 11 degrees. Whenever it shows, the light is low, with long shadows all day."
+        },
+        {
+          "h": "Practical",
+          "points": [
+            "Note where you stood so every frame matches",
+            "Charge batteries the night before: cold drains them",
+            "Post the set side by side as a carousel"
+          ]
+        }
+      ],
+      "question": "Where will you spend the shortest day with a camera?",
+      "lesson": "reading-the-light",
+      "tags": "#wintersolstice #shortestday #photochallenge #winterlight #scotland",
+      "approved": false
+    },
+    {
+      "id": "photo-of-the-year",
+      "type": "discussion",
+      "photo": "xiangqi",
+      "kicker": "Discussion",
+      "title": "Your photograph of the year",
+      "slides": [
+        {
+          "h": "Not the most liked",
+          "t": "Leave the likes out of it. Pick the one you would keep if you could only keep one from this year: the photograph that still makes you stop."
+        },
+        {
+          "h": "How to choose",
+          "points": [
+            "Go through the year month by month",
+            "Make a shortlist of ten, then three, then one",
+            "Ask what it does that the others do not"
+          ]
+        },
+        {
+          "h": "Why bother",
+          "t": "Choosing one shows you what you have learned this year, and what you want more of next year."
+        }
+      ],
+      "question": "Which one photograph from your year would you keep, and why?",
+      "lesson": null,
+      "tags": "#photooftheyear #yearinreview #photographycommunity #streetphotography #newyork",
+      "approved": false
+    },
+    {
+      "id": "print-size",
+      "type": "tip",
+      "photo": "speicherstadt-balconies",
+      "kicker": "Printing",
+      "title": "How big can you print it?",
+      "slides": [
+        {
+          "h": "The number that matters",
+          "t": "Pixels per inch. For a print you hold in your hands, aim for about 300. For a large print on a wall, seen from across the room, 150 to 200 is usually plenty."
+        },
+        {
+          "h": "Worked out at 300 ppi",
+          "points": [
+            "A4 needs 2480 x 3508 pixels",
+            "A3 needs 3508 x 4961 pixels",
+            "A 24 MP file, 6000 x 4000 pixels, prints to about 51 x 34 cm"
+          ]
+        },
+        {
+          "h": "Before you order",
+          "points": [
+            "Turn your screen brightness down: bright screens make prints look dark",
+            "Export in sRGB unless the lab asks for something else",
+            "Order one small test print first"
+          ]
+        }
+      ],
+      "question": "When did you last print one of your photographs?",
+      "lesson": "exporting",
+      "tags": "#printyourphotos #photoprint #photographytips #learnphotography #hamburg",
+      "approved": false
+    },
+    {
+      "id": "green-staircase-settings",
+      "type": "settings",
+      "photo": "green-staircase-muzx6wxbhfz",
+      "kicker": "Behind the settings",
+      "title": "Ten seconds on a staircase",
+      "slides": [
+        {
+          "h": "What these settings do",
+          "points": [
+            "16 mm takes in a whole space from close up",
+            "f/11 keeps near and far detail sharp",
+            "ISO 50 means a long shutter, so anyone walking through blurs or vanishes"
+          ]
+        },
+        {
+          "h": "About ISO 50",
+          "t": "On Canon cameras like this one, ISO 50 is an expanded setting, marked L. Canon's manuals note a somewhat narrower dynamic range, so keep an eye on bright lamps and windows."
+        },
+        {
+          "h": "Indoors",
+          "points": [
+            "Ask first: many buildings do not allow tripods",
+            "No tripod? Rest the camera on a step or rail",
+            "Use the 2 second timer so pressing the button does not shake it"
+          ]
+        }
+      ],
+      "question": "What is the longest exposure you have taken indoors?",
+      "lesson": "long-exposure",
+      "tags": "#longexposure #architecturephotography #staircase #hamburg #camerasettings",
+      "approved": false
+    },
+    {
+      "id": "watermark-question",
+      "type": "discussion",
+      "photo": "hydrant",
+      "kicker": "Discussion",
+      "title": "Watermark or not?",
+      "slides": [
+        {
+          "h": "For",
+          "points": [
+            "Your name travels with the picture when it is shared",
+            "It puts off casual copying"
+          ]
+        },
+        {
+          "h": "Against",
+          "points": [
+            "Editing tools can remove most watermarks quickly",
+            "A large one pulls the eye away from the photograph",
+            "Instagram already shows your name on every post"
+          ]
+        },
+        {
+          "h": "A middle way",
+          "t": "A small, faint signature in a corner, plus your copyright in the file's metadata. Neither stops a determined copier, and many sites strip metadata on upload, but both cost nothing."
+        }
+      ],
+      "question": "Do you watermark your photographs, and has it ever made a difference?",
+      "lesson": "exporting",
+      "tags": "#watermark #photocopyright #photographycommunity #photographers #newyorkcity",
+      "approved": false
     }
   ],
   "series": "Light, explained"
