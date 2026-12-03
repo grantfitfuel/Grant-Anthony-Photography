@@ -20,7 +20,7 @@ Environment:
   GITHUB_REPOSITORY, GITHUB_SHA  set by GitHub Actions
 """
 import json, math, os, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from PIL import Image, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -233,6 +233,33 @@ def refresh_token():
         say("::warning::Token renewed but could not be saved to the IG_TOKEN secret: " + res.stderr.strip())
 
 
+def publish(user, cid):
+    """Publish a finished container. Instagram sometimes answers "Media ID is not available"
+    for a few seconds after a container reports FINISHED, and occasionally publishes even
+    though it returned an error. So wait, check whether the post went out anyway, and
+    try again a few times before giving up. Never publishes twice."""
+    started = datetime.now(timezone.utc)
+    last = None
+    for attempt in range(6):
+        time.sleep(8 if attempt == 0 else 20)
+        try:
+            return call("POST", f"{API}/{user}/media_publish", {"creation_id": cid, "access_token": TOKEN})["id"]
+        except RuntimeError as e:
+            last = e
+            say(f"Publish attempt {attempt + 1} failed ({e}). Checking whether it went out anyway.")
+        time.sleep(10)
+        try:
+            recent = call("GET", f"{API}/{user}/media", {"fields": "id,timestamp", "limit": "3", "access_token": TOKEN}).get("data", [])
+            for m in recent:
+                ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+                if ts >= started - timedelta(seconds=30):
+                    say("It did: Instagram published it despite the error.")
+                    return m["id"]
+        except (RuntimeError, KeyError, ValueError):
+            pass
+    raise last
+
+
 def post(image_url, caption, expected_user):
     me = call("GET", f"{API}/me", {"fields": "user_id,username", "access_token": TOKEN})
     user, name = me.get("user_id") or me.get("id"), me.get("username", "")
@@ -249,8 +276,7 @@ def post(image_url, caption, expected_user):
         time.sleep(5)
     else:
         raise RuntimeError("Instagram took too long to process the image.")
-    pub = call("POST", f"{API}/{user}/media_publish", {"creation_id": cid, "access_token": TOKEN})
-    mid = pub["id"]
+    mid = publish(user, cid)
     link = ""
     try:
         link = call("GET", f"{API}/{mid}", {"fields": "permalink", "access_token": TOKEN}).get("permalink", "")
@@ -320,7 +346,7 @@ def post_carousel(image_urls, caption, expected_user):
     cid = call("POST", f"{API}/{user}/media", {"media_type": "CAROUSEL", "children": ",".join(children),
                                                  "caption": caption, "access_token": TOKEN})["id"]
     ready(cid)
-    mid = call("POST", f"{API}/{user}/media_publish", {"creation_id": cid, "access_token": TOKEN})["id"]
+    mid = publish(user, cid)
     link = ""
     try:
         link = call("GET", f"{API}/{mid}", {"fields": "permalink", "access_token": TOKEN}).get("permalink", "")
