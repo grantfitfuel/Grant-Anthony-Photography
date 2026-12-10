@@ -1311,6 +1311,24 @@
    "caption": "A case reported in the BMJ in 1995: a builder jumped down onto a 15 cm nail, and the smallest movement of it was agony. His brain saw a nail through his boot and gave him the pain of the worst.\n\nPain is something the brain produces to protect you, not a measurement of damage. That's why it can carry on after an injury has healed, and why it can change.\n\nSend this to someone who's been told their scan is clear.\n\nRewiring Pain. Out now."
   },
   {
+   "id": "np1-pain-free-today",
+   "book": "pain",
+   "date": "2026-12-11",
+   "type": "cover",
+   "label": "Free on Kindle today",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "caption": "Rewiring Pain is free on Kindle from today until Tuesday 15 December.\n\nHow the brain learns pain, and how it can learn safety again. A plain guide to modern pain science for anyone who has lived with pain longer than anyone expected.\n\nSend this to someone who could use it. And if you read it, an honest review on Amazon or Goodreads makes a real difference."
+  },
+  {
+   "id": "np2-pain-last-day",
+   "book": "pain",
+   "date": "2026-12-15",
+   "type": "cover",
+   "label": "Last day free on Kindle",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "caption": "Last day. Rewiring Pain is free on Kindle until the end of today, Tuesday 15 December.\n\nNot about pretending pain isn’t real. About understanding what your nervous system has been trying to do.\n\nHonest reviews on Amazon and Goodreads are hugely appreciated."
+  },
+  {
    "id": "nc6-pain-scans",
    "book": "pain",
    "type": "carousel",
@@ -1345,7 +1363,9 @@
      "type": "cover"
     }
    ],
-   "caption": "Normal scans, healed tissue, and it still hurts. That isn't imagined.\n\nNew pain, or pain with other symptoms, needs a proper check first. This is about the pain that has been checked and still won't let go.\n\nSend this to someone who's tired of being told nothing's wrong.\n\nRewiring Pain. Out now."
+   "caption": "Normal scans, healed tissue, and it still hurts. That isn’t imagined.\n\nNew pain, or pain with other symptoms, needs a proper check first. This is about the pain that has been checked and still won’t let go.\n\nRewiring Pain is free on Kindle until Tuesday 15 December.\n\nSend this to someone who’s tired of being told nothing’s wrong.",
+   "date": "2026-12-12",
+   "tags": "#freekindle #freebooks #kindlebooks"
   },
   {
    "id": "n16-noisy-spotlight",
@@ -1363,7 +1383,12 @@
    "type": "quote",
    "text": "Persistent pain often reflects an overprotective alarm system rather than ongoing damage.",
    "attribution": "Rewiring Pain",
-   "caption": "The alarm is sensitive, not accurate. A movement that hurts isn't necessarily doing harm, and a nervous system that has learned pain can learn safety.\n\nSend this to someone who's been living with pain longer than anyone expected.\n\nRewiring Pain. Out now."
+   "caption": "The alarm is sensitive, not accurate. A movement that hurts isn’t necessarily doing harm, and a nervous system that has learned pain can learn safety.\n\nTwo days left: Rewiring Pain is free on Kindle until Tuesday 15 December.\n\nSend this to someone who’s been living with pain longer than anyone expected.",
+   "date": "2026-12-14",
+   "format": "image",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "label": "Two days left free on Kindle",
+   "end": "Free on Kindle until Tuesday"
   },
   {
    "id": "n18-noisy-message",
@@ -1478,6 +1503,16 @@
    "text": "Free until Tuesday 15 December. A Christmas comedy of crime, love and one very offended spirit, set over one very long Christmas Eve in a snowbound Scottish town. Honest reviews on Amazon and Goodreads are hugely appreciated.",
    "button": "Get it free on Amazon",
    "url": "https://mybook.to/Notawordofalie"
+  },
+  {
+   "book": "pain",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "label": "Free on Kindle · 11 to 15 December",
+   "headline": "Rewiring Pain is free on Kindle",
+   "text": "Free until Tuesday 15 December. How the brain learns pain, and how it can learn safety again: a plain guide to modern pain science. Honest reviews on Amazon and Goodreads are hugely appreciated.",
+   "button": "Get it free on Amazon",
+   "url": "https://mybook.to/rewiringpain"
   }
  ],
  "review_copies": [
