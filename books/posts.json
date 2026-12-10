@@ -391,13 +391,87 @@
    "hold": true
   },
   {
+   "id": "fl3-lie-free-today",
+   "book": "lie",
+   "date": "2026-12-11",
+   "type": "carousel",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "slides": [
+    {
+     "type": "cover",
+     "label": "Free on Kindle today"
+    },
+    {
+     "type": "page",
+     "text": "Clementine had eaten a councillor’s hairpiece at the Carrickmuir Gala in 2022, in front of the provost.",
+     "attribution": ""
+    },
+    {
+     "type": "page",
+     "text": "She had been banned from two primary schools, a garden centre and a care home, where she had walked into the residents’ lounge during bingo and eaten the numbers.",
+     "attribution": ""
+    },
+    {
+     "type": "page",
+     "text": "She was, the girl said, the only donkey they had that was free on Christmas Eve, and there was a reason for that.",
+     "attribution": "Not a Word of a Lie, chapter one"
+    },
+    {
+     "type": "talk",
+     "label": "Free on Kindle",
+     "headline": "Free until Tuesday 15 December.",
+     "sub": "Search Not a Word of a Lie by Grant C Anthony on Amazon, or follow the link from grantanthony.co.uk/books."
+    }
+   ],
+   "caption": "Not a Word of a Lie is free on Kindle from today until Tuesday 15 December.\n\nSwipe to meet Clementine, the donkey in the nativity. She has a record.\n\nSend this to someone who needs a laugh before Christmas. And if you read it, an honest review on Amazon or Goodreads makes a real difference."
+  },
+  {
+   "id": "fl4-lie-cat",
+   "book": "lie",
+   "date": "2026-12-13",
+   "type": "quote",
+   "format": "image",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "label": "Free on Kindle until Tuesday",
+   "end": "Free on Kindle until Tuesday",
+   "text": "The cat was called Lord Hallibrae, after the judge who had sentenced him in 1983, because it had the same expression: a long, cold, disappointed stare that suggested you had let down your family, your community and the Crown.",
+   "attribution": "Not a Word of a Lie",
+   "caption": "Every cat owner knows this look.\n\nDavie McGarrity, church officer and retired safecracker, lives above the launderette with a cat named after the judge who sent him down.\n\nNot a Word of a Lie is free on Kindle until Tuesday 15 December.\n\nWhat’s your cat called, and who is it named after?"
+  },
+  {
+   "id": "fl5-lie-custard-creams",
+   "book": "lie",
+   "date": "2026-12-14",
+   "type": "quote",
+   "format": "image",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "label": "Two days left free on Kindle",
+   "end": "Free on Kindle until Tuesday",
+   "text": "On Thursday nights after Fabric he took two custard creams from the vestry tin and ate them in his car in the dark, listening to Radio Scotland, and it was the best part of his week.",
+   "attribution": "Not a Word of a Lie",
+   "caption": "Mr Pollock, Session clerk. He did not know that half the Session knew. He would have died.\n\nTwo days left: Not a Word of a Lie is free on Kindle until Tuesday 15 December.\n\nWhat’s your secret best part of the week?"
+  },
+  {
+   "id": "fl6-lie-last-day",
+   "book": "lie",
+   "date": "2026-12-15",
+   "type": "cover",
+   "label": "Last day free on Kindle",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "caption": "Last day. Not a Word of a Lie is free on Kindle until the end of today, Tuesday 15 December.\n\nA donkey with a criminal record, a priest who can’t tell a lie, and a Christmas Eve that goes very wrong in a snowbound Scottish town.\n\nIf it’s been on your list, this is the moment. Honest reviews on Amazon and Goodreads are hugely appreciated."
+  },
+  {
    "id": "fx2-lie-dermot",
    "book": "lie",
    "type": "quote",
    "date": "2026-12-12",
    "text": "I tried to lie to a man selling double glazing once and I ended up buying a conservatory.",
    "attribution": "Father Dermot, in Not a Word of a Lie",
-   "caption": "Father Dermot Quigley has never told a lie. He can’t even manage “I’m fine, thanks.”\n\nOn Christmas Eve in Carrickmuir, when every lie lets something very old climb inside you, that suddenly matters.\n\nNot a Word of a Lie. Out now."
+   "caption": "Father Dermot Quigley has never told a lie. He can’t even manage “I’m fine, thanks.”\n\nOn Christmas Eve in Carrickmuir, when every lie lets something very old climb inside you, that suddenly matters.\n\nNot a Word of a Lie is free on Kindle until Tuesday 15 December.\n\nHonest reviews on Amazon and Goodreads are hugely appreciated.",
+   "format": "image",
+   "label": "Free on Kindle until Tuesday",
+   "tags": "#freekindle #freebooks #kindlebooks",
+   "end": "Free on Kindle until Tuesday"
   },
   {
    "id": "fx3-lie-christmas-eve",
@@ -482,7 +556,6 @@
    "id": "f16-pentimento-provenance",
    "book": "pentimento",
    "type": "talk",
-   "date": "2026-12-14",
    "label": "Provenance, noun",
    "headline": "Where a thing has been.",
    "sub": "In the art world, provenance is the documented history of a work: who made it, who owned it, and how it passed from hand to hand. A gap in that history can be innocent. It can also be where the trouble starts.",
@@ -1395,6 +1468,16 @@
    "text": "Free until Tuesday 17 November. A Glasgow podcaster who debunks the paranormal, and a deathbed he can’t explain. Honest reviews on Amazon and Goodreads are hugely appreciated.",
    "button": "Get it free on Amazon",
    "url": "https://mybook.to/debunked"
+  },
+  {
+   "book": "lie",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "label": "Free on Kindle · 11 to 15 December",
+   "headline": "Not a Word of a Lie is free on Kindle",
+   "text": "Free until Tuesday 15 December. A Christmas comedy of crime, love and one very offended spirit, set over one very long Christmas Eve in a snowbound Scottish town. Honest reviews on Amazon and Goodreads are hugely appreciated.",
+   "button": "Get it free on Amazon",
+   "url": "https://mybook.to/Notawordofalie"
   }
  ],
  "review_copies": [
