@@ -503,6 +503,25 @@ def hand_over(p, data, account, log, now, video, info, cap):
 
 # ---------- main ----------
 def main():
+    """With ACCOUNT=auto, post for every account due today, one after the other, so that on a day
+    when both accounts are due a single run (such as the 18:00 outside timer) posts both."""
+    asked = (os.environ.get("ACCOUNT") or "auto").strip().lower()
+    if asked != "auto" or MODE == "check":
+        return run()
+    done = set()
+    while True:
+        data = load_json(QUEUE_PATH, None) or {"accounts": {}}
+        log = load_json(LOG_PATH, {"posted": []})
+        account = account_for_today(data, now_uk(), log)
+        if account in done or (account is None and done):
+            return
+        if account is None:
+            return run()      # says there is nothing to post today
+        done.add(account)
+        run(account)
+
+
+def run(forced=None):
     data = load_json(QUEUE_PATH, None)
     if not data:
         fail("books/posts.json not found.")
@@ -510,7 +529,7 @@ def main():
     now = now_uk()
     scheduled = os.environ.get("SCHEDULED") == "1"
 
-    account = (os.environ.get("ACCOUNT") or "auto").strip().lower()
+    account = forced or (os.environ.get("ACCOUNT") or "auto").strip().lower()
     if MODE == "check":
         return check_access(data)
     if account == "auto":
