@@ -15,10 +15,13 @@ on:
       - scripts/build_seo.py
       - scripts/build_pages.py
       - books/notes/**
-  # once a day, so notes dated in the future go live on their day, and a promotion in
-  # books/posts.json appears and disappears on time (Amazon promotions change at 08:00 UK)
+  # every hour, so notes dated in the future go live on their day, and a promotion in
+  # books/posts.json appears and disappears on time (Amazon promotions change at 08:00 UK).
+  # GitHub often drops or delays scheduled runs by many hours, so one run a day was not enough.
+  # A run with nothing to change commits nothing. An outside timer (cron-job.org) starting this
+  # workflow at 08:20 UK each day makes the 08:00 change reliable.
   schedule:
-    - cron: "17 8 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
