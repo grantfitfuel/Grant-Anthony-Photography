@@ -30,6 +30,7 @@ body{background:var(--bg);color:var(--fg)}
 .sp.wide{max-width:1100px}
 .sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
 .sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h3{font-weight:600;font-size:18px;line-height:1.3;margin:30px 0 8px}
 .sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
 .sp p,.sp li{line-height:1.7;opacity:.9}
 .sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
@@ -128,26 +129,26 @@ body{background:var(--bg);color:var(--fg)}
 <p>These are the two jobs most photographers use Photoshop for: tidying up distractions and shaping the light. Both are done on separate layers, so nothing is permanent.</p>
 <p>Start by sending the photograph from Lightroom to Photoshop, as in Adobe 8.</p>
 <h2>Clean-up, step by step</h2>
-<p>### Make a layer to work on</p>
+<h3>Make a layer to work on</h3>
 <ol><li>Click the <strong>new layer</strong> icon (a square with a plus) at the bottom of the Layers panel, or press <strong>Ctrl+Shift+N</strong> (Cmd+Shift+N on a Mac) and click OK</li><li>Double-click the new layer&#x27;s name and type &quot;Clean-up&quot;</li></ol>
-<p>### Spot Healing Brush: dust and small distractions</p>
+<h3>Spot Healing Brush: dust and small distractions</h3>
 <ol><li>In the toolbar on the left, click the <strong>Spot Healing Brush</strong> (a plaster with a dotted circle) or press <strong>J</strong>. If another tool is showing in its place, click and hold it to choose Spot Healing Brush from the list</li><li>In the options bar along the top, set <strong>Type</strong> to <strong>Content-Aware</strong> and tick <strong>Sample All Layers</strong>. This lets it work on your empty layer using the photograph underneath</li><li>Make the brush slightly bigger than the spot with <strong>[</strong> and <strong>]</strong></li><li>Click on a dust spot, or paint over a twig or wire. Photoshop blends it away</li></ol>
-<p>### Remove tool: larger objects</p>
+<h3>Remove tool: larger objects</h3>
 <ol><li>Click and hold the Spot Healing Brush icon and choose the <strong>Remove tool</strong> (a plaster with sparkles). Pressing <strong>Shift+J</strong> also cycles through this group</li><li>Tick <strong>Sample All Layers</strong> in the options bar</li><li>Paint roughly over the whole object, such as a person, a bin or a sign. When you let go, Photoshop fills it in</li></ol>
-<p>### Clone Stamp: edges and patterns</p>
+<h3>Clone Stamp: edges and patterns</h3>
 <p>The healing tools can smudge near straight edges and repeating patterns. The Clone Stamp copies exactly.</p>
 <ol><li>Press <strong>S</strong>, or click the <strong>rubber stamp</strong> icon</li><li>In the options bar, set <strong>Sample</strong> to <strong>Current &amp; Below</strong></li><li>Hold <strong>Alt</strong> (Option on a Mac) and click on a clean area to copy from</li><li>Let go of Alt and paint over the problem. A small cross shows where it is copying from</li></ol>
-<p>### Content-Aware Fill: bigger patches</p>
+<h3>Content-Aware Fill: bigger patches</h3>
 <ol><li>Click on the <strong>Background</strong> layer (Content-Aware Fill needs real pixels to work on)</li><li>Press <strong>L</strong> for the Lasso and draw loosely around the area to remove</li><li>Choose <strong>Edit, Content-Aware Fill</strong>. A preview appears on the right</li><li>At the bottom right, set <strong>Output To</strong> to <strong>New Layer</strong>, then click <strong>OK</strong></li></ol>
-<p>### Generative Fill</p>
+<h3>Generative Fill</h3>
 <p>Draw a selection with the Lasso, then click <strong>Generative Fill</strong> on the small bar that appears under it. Leave the box empty and click <strong>Generate</strong> to remove, or type what should be there. It needs an internet connection and uses Adobe generative credits.</p>
 <p>Check the rules before entering a cleaned-up photograph in a competition. Many allow removing dust and small distractions but not adding things, and some do not allow generative AI at all.</p>
 <p>The Cleaning up a photograph and Portrait retouching lessons go into more detail.</p>
 <h2>Dodge and burn, step by step</h2>
-<p>### Set up the layer</p>
+<h3>Set up the layer</h3>
 <ol><li>Click the top layer in the Layers panel</li><li>Choose <strong>Layer, New, Layer</strong> (or Alt-click, Option-click on a Mac, the new layer icon) to open the New Layer box</li><li>Name it &quot;Dodge and burn&quot;. Set <strong>Mode</strong> to <strong>Overlay</strong></li><li>Tick <strong>Fill with Overlay-neutral color (50% gray)</strong> and click <strong>OK</strong></li></ol>
 <p>The layer is grey, but in Overlay mode grey is invisible, so the photograph looks unchanged.</p>
-<p>### Paint the light</p>
+<h3>Paint the light</h3>
 <ol><li>Press <strong>B</strong> for the Brush. Right-click the photograph and choose a soft round brush with <strong>Hardness 0%</strong></li><li>In the options bar, set <strong>Opacity</strong> to 5 to 10%</li><li>Press <strong>D</strong> for black and white. Press <strong>X</strong> so <strong>white</strong> is on top: painting now <strong>dodges</strong> (lightens)</li><li>Paint over the subject and the paths you want the eye to follow. Build it up with many light strokes</li><li>Press <strong>X</strong> to switch to <strong>black</strong>: painting now <strong>burns</strong> (darkens). Paint over bright edges and distractions</li><li>Hide the layer with its <strong>eye</strong> to compare. Too strong? Lower the layer&#x27;s <strong>Opacity</strong> at the top of the Layers panel</li></ol>
 <h2>Finishing</h2>
 <ul><li>Hide each layer in turn to check it is actually helping</li><li>For effects that need everything merged into one layer, use <strong>stamp visible</strong>: Ctrl+Alt+Shift+E (Cmd+Option+Shift+E on a Mac). It creates a merged layer on top and keeps the rest</li><li>Choose <strong>File, Save</strong> and close to send it back to Lightroom</li></ul>
