@@ -44,7 +44,7 @@ GUIDE_NAMES = {
     "triangle": "the exposure triangle", "lightdir": "the direction of light", "reflect": "how reflections work",
     "dof": "depth of field", "aspects": "aspect ratios", "tides": "tides", "sunstar": "sunstars", "ghosts": "lens flare",
     "backup": "three copies on three storage points", "orton": "the Orton effect", "sharpen": "sharpening and halos",
-    "overdo": "pushing the sliders too far", "kelvin": "white balance in kelvin", "points": "black and white points",
+    "overdo": "pushing the sliders too far", "kelvin": "white balance in kelvin", "points": "black and white points", "colourwheel": "the colour wheel and colour harmonies",
     "double": "double exposure blend modes",
 }
 
@@ -55,6 +55,7 @@ body{background:var(--bg);color:var(--fg)}
 .sp.wide{max-width:1100px}
 .sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
 .sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h3{font-weight:600;font-size:18px;line-height:1.3;margin:30px 0 8px}
 .sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
 .sp p,.sp li{line-height:1.7;opacity:.9}
 .sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
@@ -173,6 +174,32 @@ def find_photo(photos, key):
     return next((p for p in photos if p["id"].lower() == k or (p.get("title") or "").strip().lower() == k), None)
 
 
+def list_html(lines):
+    """A list block: numbered or bulleted items, each optionally followed by
+    indented sub-items, which become a nested list. None if it is not a list."""
+    item = r"^(\d+\.|[-*]) "
+    if not re.match(item, lines[0]) or not all(re.match(item, x) or re.match(r"^\s+(\d+\.|[-*]) ", x) for x in lines):
+        return None
+    def tag(x):
+        return "ol" if re.match(r"^\s*\d+\.", x) else "ul"
+    out, sub_ = [], []
+    def close_sub():
+        if sub_:
+            t = tag(sub_[0])
+            items = "".join("<li>" + inline(re.sub(r"^\s*(\d+\.|[-*])\s+", "", x)) + "</li>" for x in sub_)
+            out[-1] = out[-1][:-5] + "<" + t + ">" + items + "</" + t + "></li>"
+            sub_.clear()
+    for x in lines:
+        if re.match(item, x):
+            close_sub()
+            out.append("<li>" + inline(re.sub(r"^(\d+\.|[-*])\s+", "", x)) + "</li>")
+        else:
+            sub_.append(x)
+    close_sub()
+    t = tag(lines[0])
+    return f"<{t}>" + "".join(out) + f"</{t}>"
+
+
 def lesson_body(text, photos, lesson_id):
     out = []
     for block in re.split(r"\n\s*\n", (text or "").replace("\r", "")):
@@ -195,14 +222,16 @@ def lesson_body(text, photos, lesson_id):
             what = GUIDE_NAMES.get(m.group(1), "this") if m else "the exposure triangle"
             out.append(f'<p class="demo"><b>Interactive demo:</b> {esc(what)}. <a href="/#l/{lesson_id}">Try it in the interactive lesson</a>.</p>')
             continue
+        if block.startswith("### "):
+            out.append(f"<h3>{inline(block[4:])}</h3>")
+            continue
         if block.startswith("## "):
             out.append(f"<h2>{inline(block[3:])}</h2>")
             continue
         lines = block.split("\n")
-        if all(re.match(r"^\d+\. ", x.strip()) for x in lines):
-            out.append("<ol>" + "".join("<li>" + inline(re.sub(r"^\d+\.\s+", "", x.strip())) + "</li>" for x in lines) + "</ol>")
-        elif all(re.match(r"^[-*] ", x.strip()) for x in lines):
-            out.append("<ul>" + "".join(f"<li>{inline(x.strip()[2:])}</li>" for x in lines) + "</ul>")
+        lst = list_html(lines)
+        if lst:
+            out.append(lst)
         elif all(x.strip().startswith(">") for x in lines):
             out.append("<blockquote>" + inline(" ".join(re.sub(r"^>\s?", "", x.strip()) for x in lines)) + "</blockquote>")
         else:
