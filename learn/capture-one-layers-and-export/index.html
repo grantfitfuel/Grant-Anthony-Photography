@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Capture One: layers, masks and export: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="Local edits in Capture One are done on layers, each with its own mask. Then export with a process recipe.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/capture-one-layers-and-export/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Capture One: layers, masks and export: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="Local edits in Capture One are done on layers, each with its own mask. Then export with a process recipe.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/capture-one-layers-and-export/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/medium/botallack.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1067">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Capture One: layers, masks and export: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="Local edits in Capture One are done on layers, each with its own mask. Then export with a process recipe.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/medium/botallack.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/capture-one-layers-and-export/#lesson",
+   "url": "https://grantanthony.co.uk/learn/capture-one-layers-and-export/",
+   "headline": "Capture One: layers, masks and export",
+   "description": "Local edits in Capture One are done on layers, each with its own mask. Then export with a process recipe.",
+   "image": "https://grantanthony.co.uk/images/medium/botallack.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Capture One: layers, masks and export",
+     "item": "https://grantanthony.co.uk/learn/capture-one-layers-and-export/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>Capture One: layers, masks and export</h1>
+<p class="lede">Local edits in Capture One are done on layers, each with its own mask. Then export with a process recipe.</p>
+<figure><img src="/images/medium/botallack.jpg" srcset="/images/thumbs/botallack.jpg 1000w, /images/medium/botallack.jpg 1600w, /images/botallack.jpg 2576w" sizes="(max-width: 760px) 100vw, 760px" width="2576" height="1718" alt="Botallack. Botallack, on the far west coast of Cornwall. The old tin mine engine houses cling to the cliffs above the Atlantic, part of the Cornish mining landscape that is now a World Heritage Site. Here the sun is low over the sea, lighting a path across the water, while pink flowers along the clifftop path lead the eye down to the cove and out to the engine houses." decoding="async"><figcaption><a href="/photo/botallack/">Botallack</a> &middot; Botallack, St Just, Cornwall</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/capture-one-layers-and-export">Open the interactive lesson</a></div>
+<p>In Capture One, any adjustment can be applied to just part of the photograph by putting it on a <strong>layer</strong> with a <strong>mask</strong>. It works rather like Lightroom&#x27;s masks, with Photoshop-style layers.</p>
+<h2>Adding a layer</h2>
+<ol><li>Find the <strong>Layers &amp; Masks</strong> tool (called simply Layers in older versions). It sits near the top of the Exposure, Color and Details tool tabs</li><li>Click the <strong>+</strong> at the bottom of the tool to add a new empty adjustment layer. Click and hold the <strong>+</strong> for more choices: <strong>New Filled Adjustments Layer</strong> (the effect everywhere, to be erased from places), <strong>New Heal Layer</strong> and <strong>New Clone Layer</strong></li><li>Double-click the layer name and rename it, such as &quot;Sky darker&quot;</li></ol>
+<p>With the layer selected, the tools you change (Exposure, Clarity, Color Balance and so on) affect only that layer. Select <strong>Background</strong> to go back to editing the whole photograph.</p>
+<h2>Making the mask</h2>
+<p>Use the mask tools (in the top toolbar and the Layers &amp; Masks tool), with the layer selected:</p>
+<ul><li><strong>Brush (B):</strong> paint where you want the effect. Right-click the photograph to set size, hardness and opacity. Tick <strong>Auto Mask</strong> to follow edges</li><li><strong>Eraser:</strong> remove from the mask. A <strong>Magic Eraser</strong> removes areas of similar colour</li><li><strong>Linear Gradient (L):</strong> drag across the photograph, such as down from the top for a sky</li><li><strong>Radial Gradient (T):</strong> drag an oval round the subject; its centre gets the effect, fading outward</li><li><strong>Magic Brush:</strong> click on an area of similar colour and brightness</li><li><strong>AI masking:</strong> recent versions can make <strong>Subject</strong>, <strong>Background</strong> and <strong>People</strong> masks for you, and <strong>AI Select</strong> picks an object you click</li></ul>
+<p>Turn the mask display on in the Layers &amp; Masks tool to see the red overlay. Right-click a layer for <strong>Refine Mask</strong> (tightens a rough mask to the edges), <strong>Feather Mask</strong> and <strong>Invert Mask</strong>. Masks can be combined with add, subtract and intersect on recent versions.</p>
+<h2>Dodge and burn</h2>
+<p>Make a layer called &quot;Dodge&quot; and brush over the subject with <strong>Exposure</strong> at +0.3. Make another called &quot;Burn&quot; and brush over bright edges with Exposure at −0.3. Lower the layer&#x27;s <strong>Opacity</strong> in the Layers &amp; Masks tool if it is too strong.</p>
+<h2>Cleaning up</h2>
+<p>Choose the <strong>Heal Brush</strong> (<strong>Q</strong>) and paint over dust or a small distraction; Capture One creates a heal layer for you and picks a source area, which you can drag somewhere better. The <strong>Clone Brush</strong> (<strong>S</strong>) copies exactly: hold Alt (Option on a Mac) and click to set the source first. For bigger removals you may still need Photoshop, Affinity or GIMP: right-click the photograph and choose <strong>Edit With</strong> to send a copy.</p>
+<h2>Exporting with a process recipe</h2>
+<p>A <strong>process recipe</strong> is a saved export setting.</p>
+<ol><li>Open the <strong>Process Recipes</strong> tool (Output tool tab)</li><li>Click <strong>+</strong> and name it, such as &quot;Competition&quot;</li><li><strong>Basic</strong> tab: <strong>Format</strong> JPEG, <strong>Quality</strong> 85 to 90, <strong>ICC Profile</strong> sRGB, <strong>Scale</strong> to <strong>Long Edge</strong> and type the size, such as 2000 pixels</li><li><strong>File</strong> tab: choose the output folder and naming</li><li><strong>Metadata</strong> tab: choose what to include</li><li>Select the photographs, tick the recipe and click <strong>Process</strong></li></ol>
+<p>For a quick one-off, <strong>File, Export, Images</strong> lets you set everything in one window.</p>
+<p>Check each competition&#x27;s size and naming rules. The Exporting for screen and print lesson goes into more detail.</p>
+<blockquote>Layers for the parts, recipes for the output.</blockquote>
+<h2>Your challenge</h2>
+<p>Add a layer, draw a linear gradient over the sky and darken it a little. Add a second layer with an AI subject mask and lift its exposure slightly. Then set up a process recipe for competitions and export the result.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/capture-one-editing-order/"><small>Previous</small>Capture One: a sensible editing order</a><a href="/learn/dxo-photolab-getting-started/" style="text-align:right"><small>Next</small>DxO PhotoLab: getting started</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

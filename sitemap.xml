@@ -349,6 +349,114 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://grantanthony.co.uk/learn/sharp-photos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/spikey-muzxrkrz926.jpg</image:loc>
+      <image:title>Spikey</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/camera-modes/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/one-way.jpg</image:loc>
+      <image:title>One way</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/focusing/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/xiangqi.jpg</image:loc>
+      <image:title>Xiangqi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/aperture/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/lofoten-boat-muzz3lxyria.jpg</image:loc>
+      <image:title>Lofoten Boat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/shutter-speed/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/where-the-river-steals-the-fire-mvlei78zxm2.jpg</image:loc>
+      <image:title>Where The River Steals The Fire</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/iso/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/bedruthan-steps-mwtqxv6qzgr.jpg</image:loc>
+      <image:title>Bedruthan Steps</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/metering/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/bleached.jpg</image:loc>
+      <image:title>Bleached</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/histogram/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/raw-or-jpeg/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/south-uist-muzxduu15bc.jpg</image:loc>
+      <image:title>South Uist</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/lenses/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/first-light.jpg</image:loc>
+      <image:title>First light</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/before-you-go/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/lofoten-shore.jpg</image:loc>
+      <image:title>Lofoten shore</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/phone-camera/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/walk.jpg</image:loc>
+      <image:title>Walk</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://grantanthony.co.uk/learn/exposure-triangle/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -481,6 +589,24 @@
     <image:image>
       <image:loc>https://grantanthony.co.uk/images/reflections-of-bath-grant-anthony-muzxkg9jl68.jpg</image:loc>
       <image:title>Reflections of Bath</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/colour-theory/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/lanterns.jpg</image:loc>
+      <image:title>Lanterns</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/project-work/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/mulberry-street.jpg</image:loc>
+      <image:title>Mulberry Street</image:title>
     </image:image>
   </url>
   <url>
@@ -643,6 +769,267 @@
     <image:image>
       <image:loc>https://grantanthony.co.uk/images/lofoten-shore.jpg</image:loc>
       <image:title>Lofoten shore</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-choosing-your-tools/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-finding-your-way/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-import-and-organise/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-pick-your-best/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-global-edits/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-masks/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-lightroom-mobile/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-round-trip/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-photoshop-cleanup/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/adobe-export/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/storm-over-the-dunes.jpg</image:loc>
+      <image:title>Storm over the dunes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/snapseed-getting-started/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/walk.jpg</image:loc>
+      <image:title>Walk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/snapseed-editing-order/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/walk.jpg</image:loc>
+      <image:title>Walk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/affinity-getting-started/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/chilehaus.jpg</image:loc>
+      <image:title>Chilehaus</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/affinity-develop/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/chilehaus.jpg</image:loc>
+      <image:title>Chilehaus</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/affinity-layers-and-export/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/chilehaus.jpg</image:loc>
+      <image:title>Chilehaus</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/capture-one-getting-started/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/botallack.jpg</image:loc>
+      <image:title>Botallack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/capture-one-editing-order/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/botallack.jpg</image:loc>
+      <image:title>Botallack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/capture-one-layers-and-export/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/botallack.jpg</image:loc>
+      <image:title>Botallack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/dxo-photolab-getting-started/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/loch-maree-muzx0s79fsh.jpg</image:loc>
+      <image:title>Loch Maree</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/dxo-photolab-editing-order/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/loch-maree-muzx0s79fsh.jpg</image:loc>
+      <image:title>Loch Maree</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/dxo-photolab-local-and-export/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/loch-maree-muzx0s79fsh.jpg</image:loc>
+      <image:title>Loch Maree</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/luminar-getting-started/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/rings-rising.jpg</image:loc>
+      <image:title>Rings, rising</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/luminar-masks-and-export/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/rings-rising.jpg</image:loc>
+      <image:title>Rings, rising</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/darktable-getting-started/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/sprinkenhof.jpg</image:loc>
+      <image:title>Sprinkenhof</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/darktable-editing-order/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/sprinkenhof.jpg</image:loc>
+      <image:title>Sprinkenhof</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/darktable-masks-and-export/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/sprinkenhof.jpg</image:loc>
+      <image:title>Sprinkenhof</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/gimp-getting-started/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/spiral.jpg</image:loc>
+      <image:title>Spiral</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/gimp-layers-and-cleanup/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/spiral.jpg</image:loc>
+      <image:title>Spiral</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grantanthony.co.uk/learn/phone-photo-apps-apple-photos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grantanthony.co.uk/images/lanterns.jpg</image:loc>
+      <image:title>Lanterns</image:title>
     </image:image>
   </url>
   <url>

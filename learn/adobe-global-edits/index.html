@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adobe 5: The editing order in Lightroom Classic: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="Work down the Develop panels in a sensible order: fix the foundations, set the tones, then the colour, and finish with detail.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/adobe-global-edits/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Adobe 5: The editing order in Lightroom Classic: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="Work down the Develop panels in a sensible order: fix the foundations, set the tones, then the colour, and finish with detail.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/adobe-global-edits/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/storm-over-the-dunes.jpg">
+<meta property="og:image:width" content="1498">
+<meta property="og:image:height" content="999">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adobe 5: The editing order in Lightroom Classic: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="Work down the Develop panels in a sensible order: fix the foundations, set the tones, then the colour, and finish with detail.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/storm-over-the-dunes.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/adobe-global-edits/#lesson",
+   "url": "https://grantanthony.co.uk/learn/adobe-global-edits/",
+   "headline": "Adobe 5: The editing order in Lightroom Classic",
+   "description": "Work down the Develop panels in a sensible order: fix the foundations, set the tones, then the colour, and finish with detail.",
+   "image": "https://grantanthony.co.uk/images/storm-over-the-dunes.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Adobe 5: The editing order in Lightroom Classic",
+     "item": "https://grantanthony.co.uk/learn/adobe-global-edits/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>Adobe 5: The editing order in Lightroom Classic</h1>
+<p class="lede">Work down the Develop panels in a sensible order: fix the foundations, set the tones, then the colour, and finish with detail.</p>
+<figure><img src="/images/storm-over-the-dunes.jpg" srcset="/images/thumbs/storm-over-the-dunes.jpg 1000w, /images/storm-over-the-dunes.jpg 1498w" sizes="(max-width: 760px) 100vw, 760px" width="1498" height="999" alt="Storm over the dunes. Namibia. A twisted, leafless tree stands in front of orange dunes, while a purple storm sky gathers behind. The bright ground against the dark cloud is down to the weather, not the landscape." decoding="async"><figcaption><a href="/photo/storm-over-the-dunes/">Storm over the dunes</a> &middot; Namibia</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/adobe-global-edits">Open the interactive lesson</a></div>
+<p>Lightroom lets you move any slider in any order, but some steps change what the later ones do. Working in a steady order gives better results and fewer second guesses.</p>
+<p>Every edit here is non-destructive. Nothing touches your original file, and the <strong>History</strong> panel on the left lets you step back to any point.</p>
+<h2>Getting into Develop</h2>
+<ol><li>In the <strong>Library</strong> grid, click the photograph you want to edit</li><li>Press <strong>D</strong>, or click <strong>Develop</strong> at the top right</li><li>The editing panels are on the right. Right-click the word <strong>Basic</strong> and tick <strong>Solo Mode</strong>, so only one panel is open at a time</li></ol>
+<h2>1. Foundations</h2>
+<p>### Profile</p>
+<p>At the top of the <strong>Basic</strong> panel is <strong>Profile</strong>, usually set to Adobe Color. Click the menu to change it. <strong>Adobe Color</strong> is a good start. To see more, click the small <strong>four-squares icon</strong> beside it: hover over each profile to preview it, click to choose, then click <strong>Close</strong>. For RAW files, the <strong>Camera Matching</strong> group gives the look of the camera&#x27;s own JPEG.</p>
+<p>### Lens corrections</p>
+<ol><li>Scroll down the right side and click <strong>Lens Corrections</strong></li><li>Tick <strong>Remove Chromatic Aberration</strong> (it removes coloured fringes on edges)</li><li>Tick <strong>Use Profile Corrections</strong>. Lightroom finds your lens and fixes distortion and darkened corners. If it cannot find the lens, choose the make and model from the menus underneath</li></ol>
+<p>### Crop and straighten</p>
+<ol><li>Press <strong>R</strong>, or click the <strong>Crop</strong> icon (a dotted square) under the histogram</li><li>Drag a corner or edge of the frame inward. Drag inside the frame to move the photograph</li><li>To straighten, drag the <strong>Angle</strong> slider, or click <strong>Auto</strong> to let Lightroom level the horizon</li><li>Click the <strong>padlock</strong> to lock or unlock the shape (or press <strong>A</strong>). <strong>X</strong> switches between landscape and portrait</li><li>Press <strong>Enter</strong>, or click <strong>Close</strong>, to apply</li></ol>
+<p>The Cropping and aspect ratios lesson covers composition.</p>
+<h2>2. Tones (Basic panel, top to bottom)</h2>
+<p>### White balance</p>
+<ol><li>In the <strong>Basic</strong> panel, click the <strong>eyedropper</strong> beside &quot;WB&quot; (or press <strong>W</strong>)</li><li>Move it over the photograph and click on something that should be neutral grey or white, such as a cloud, a wall or a road</li><li>If the result is still off, drag <strong>Temp</strong> (left for cooler and bluer, right for warmer and yellower) and <strong>Tint</strong> (left for greener, right for more magenta)</li></ol>
+<p>The White balance lesson explains why it matters.</p>
+<p>### Exposure to Blacks</p>
+<p>Work down the sliders in order, watching the photograph, not the numbers:</p>
+<ul><li><strong>Exposure:</strong> the overall brightness. Judge it on the main subject</li><li><strong>Contrast:</strong> a little often helps RAW files, which start flat</li><li><strong>Highlights:</strong> drag left to bring back detail in a bright sky</li><li><strong>Shadows:</strong> drag right to open up dark areas. Go gently, or the photograph turns grey and flat</li><li><strong>Whites</strong> and <strong>Blacks:</strong> set the brightest and darkest points</li></ul>
+<p>### Checking for clipping</p>
+<p>&quot;Clipping&quot; means areas that have turned pure white or pure black, with no detail left.</p>
+<ul><li>Hold <strong>Alt</strong> (Option on a Mac) while you drag <strong>Whites</strong>. The photograph turns black; anything that appears in colour or white is clipping. Stop just before large areas appear. Do the same with <strong>Blacks</strong>: the photograph turns white and clipped areas show dark</li><li>Or press <strong>J</strong> to switch on clipping warnings: clipped highlights show red, clipped shadows show blue. Press <strong>J</strong> again to turn them off. You can also click the small triangles at the top corners of the histogram</li></ul>
+<p>The Black and white points lesson explains this in more detail.</p>
+<h2>3. Presence and colour</h2>
+<p>Still in <strong>Basic</strong>, under the tone sliders:</p>
+<ul><li><strong>Texture</strong> sharpens fine detail; <strong>Clarity</strong> adds mid-tone punch; <strong>Dehaze</strong> cuts haze. All three go wrong quickly, so keep them low, around +5 to +20</li><li><strong>Vibrance</strong> before <strong>Saturation.</strong> Vibrance lifts muted colours and protects skin tones</li></ul>
+<p>Then the panels below Basic:</p>
+<ul><li><strong>Tone Curve:</strong> for finer contrast. Switch to the <strong>point curve</strong> (one of the small round buttons at the top of the panel; hover to see their names), click on the line a quarter of the way up and drag down slightly, then three quarters of the way up and drag up slightly. That gentle S shape adds contrast</li><li><strong>Color Mixer:</strong> change one colour at a time. Choose the <strong>Luminance</strong> controls (in the HSL view), then click the small <strong>target icon</strong> (the Targeted Adjustment tool). Click on a blue sky in the photograph and drag downward to darken just the blues</li><li><strong>Color Grading:</strong> tint the shadows, mid-tones and highlights. Drag the small dot in a colour wheel outward a little. A little goes a long way. The Colour theory lesson helps here</li></ul>
+<h2>4. Detail and finishing</h2>
+<p>### Sharpening and noise</p>
+<ol><li>Press <strong>Z</strong> to zoom to 100% on an important area</li><li>Open the <strong>Detail</strong> panel</li><li><strong>Sharpening:</strong> the default (Amount 40) is a sound start. Hold <strong>Alt</strong> (Option) while dragging <strong>Masking</strong> to the right: white areas get sharpened, black areas are left alone. This keeps skies smooth</li><li><strong>Noise Reduction:</strong> for high ISO photographs, click <strong>Denoise</strong>, check the preview and click <strong>Enhance</strong>. Depending on your version, it may save the result as a separate DNG file next to the original</li></ol>
+<p>The Sharpening and noise lesson covers the settings.</p>
+<p>### Effects</p>
+<p>In the <strong>Effects</strong> panel, a <strong>Post-Crop Vignetting</strong> Amount of around −10 gently darkens the corners. <strong>Grain</strong> adds film-like texture. Both are optional.</p>
+<h2>Checking your work</h2>
+<ul><li>Press <strong>\</strong> (backslash) to see the before version; press it again to return to your edit</li><li>Press <strong>Y</strong> to see them side by side. Press <strong>Y</strong> again to go back</li><li>Step away for a few minutes, then look again with fresh eyes</li></ul>
+<h2>Copying the edit to similar photographs</h2>
+<ol><li>In the filmstrip, click the photograph you have edited</li><li><strong>Ctrl-click</strong> (Cmd-click) the others you want to match</li><li>Click <strong>Sync</strong> at the bottom right of the panels</li><li>Tick the settings to copy. Usually leave <strong>Crop</strong> and <strong>Masking</strong> unticked. Click <strong>Synchronize</strong></li></ol>
+<p>The Editing lightly lesson is worth reading alongside this one.</p>
+<blockquote>Fix it, then finish it. Foundations first, flourishes last.</blockquote>
+<h2>Your challenge</h2>
+<p>Edit one photograph using only the order in this lesson, writing down each step as you go. Then press the backslash key to see the before version, and again to return to your edit. Did any step make it worse? Undo that one.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/adobe-pick-your-best/"><small>Previous</small>Adobe 4: Picking your best photographs</a><a href="/learn/adobe-masks/" style="text-align:right"><small>Next</small>Adobe 6: Local edits with masks</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

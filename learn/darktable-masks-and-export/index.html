@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>darktable: masks, retouch and export: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="Every darktable module can be applied to part of the photograph with a mask. Then clean up with retouch and export a JPEG.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/darktable-masks-and-export/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="darktable: masks, retouch and export: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="Every darktable module can be applied to part of the photograph with a mask. Then clean up with retouch and export a JPEG.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/darktable-masks-and-export/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/medium/sprinkenhof.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1365">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="darktable: masks, retouch and export: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="Every darktable module can be applied to part of the photograph with a mask. Then clean up with retouch and export a JPEG.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/medium/sprinkenhof.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/darktable-masks-and-export/#lesson",
+   "url": "https://grantanthony.co.uk/learn/darktable-masks-and-export/",
+   "headline": "darktable: masks, retouch and export",
+   "description": "Every darktable module can be applied to part of the photograph with a mask. Then clean up with retouch and export a JPEG.",
+   "image": "https://grantanthony.co.uk/images/medium/sprinkenhof.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "darktable: masks, retouch and export",
+     "item": "https://grantanthony.co.uk/learn/darktable-masks-and-export/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>darktable: masks, retouch and export</h1>
+<p class="lede">Every darktable module can be applied to part of the photograph with a mask. Then clean up with retouch and export a JPEG.</p>
+<figure><img src="/images/medium/sprinkenhof.jpg" srcset="/images/thumbs/sprinkenhof.jpg 1000w, /images/medium/sprinkenhof.jpg 1600w, /images/sprinkenhof.jpg 2576w" sizes="(max-width: 760px) 100vw, 760px" width="2576" height="2197" alt="Sprinkenhof. The Sprinkenhof, one of the great brick office buildings of Hamburg’s Kontorhaus district, which is a UNESCO World Heritage Site together with the Speicherstadt. At night, in black and white, the dark brick almost disappears and the building becomes a grid of lit windows around the curved central tower. Rain on the paving carries the light down to the bottom of the frame." decoding="async"><figcaption><a href="/photo/sprinkenhof/">Sprinkenhof</a> &middot; Kontorhaus District, Hamburg</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/darktable-masks-and-export">Open the interactive lesson</a></div>
+<h2>Masks</h2>
+<p>At the bottom of most modules is a row of <strong>mask icons</strong>. Choose one, and that module&#x27;s effect is limited to the masked area:</p>
+<ul><li><strong>uniformly:</strong> no mask; the whole photograph</li><li><strong>drawn mask:</strong> draw shapes on the photograph: a <strong>brush</strong>, <strong>circle</strong>, <strong>ellipse</strong>, <strong>path</strong> or <strong>gradient</strong></li><li><strong>parametric mask:</strong> chooses pixels by brightness or colour, such as &quot;only the bright parts&quot;</li><li><strong>drawn &amp; parametric:</strong> both together</li></ul>
+<p>### Example: darken the sky</p>
+<ol><li>Open the <strong>exposure</strong> module. Click the <strong>multiple instances</strong> icon (two overlapping rectangles) in its header and choose <strong>new instance</strong>, so the main exposure stays as it is</li><li>At the bottom of the new instance, click <strong>drawn mask</strong>, then the <strong>gradient</strong> shape</li><li>Click on the photograph where the sky meets the land. Drag the line to angle it; the area above gets the effect</li><li>Lower <strong>exposure</strong> to around −0.3</li><li>Use <strong>feathering radius</strong> and <strong>blurring radius</strong> in the mask options to soften the edge</li><li>Click the <strong>display mask</strong> icon (yellow) to see what is covered</li></ol>
+<p>Rename the instance (choose <strong>rename</strong> from the multiple instances menu) so you remember what it does.</p>
+<p>### Dodge and burn</p>
+<p>Use more instances of <strong>exposure</strong> with brush masks: one lifting the subject by +0.3, another darkening bright edges by −0.3. Lower the module&#x27;s <strong>opacity</strong> if it is too strong.</p>
+<h2>Retouch</h2>
+<p>The <strong>retouch</strong> module removes dust and small distractions:</p>
+<ol><li>Choose <strong>heal</strong> (or <strong>clone</strong>) in the module</li><li>Choose a shape, such as the <strong>circle</strong>, and click on the problem</li><li>darktable picks a source area and shows it with an arrow. Drag the source to a better spot if needed</li></ol>
+<p>For larger removals, export a TIFF and use GIMP, Affinity or Photoshop.</p>
+<h2>Export</h2>
+<p>In the <strong>lighttable</strong>, find the <strong>export</strong> module on the right:</p>
+<ol><li><strong>storage options:</strong> <strong>file on disk</strong>. Set the folder and file name pattern</li><li><strong>format options:</strong> <strong>JPEG</strong>, quality around 90</li><li><strong>global options:</strong> set the size <strong>in pixels</strong>. Enter the long edge in both boxes, such as 2000 × 2000, and darktable fits the photograph inside. Set the <strong>profile</strong> to <strong>sRGB</strong></li><li>Select the photographs and click <strong>export</strong></li></ol>
+<p>Save the settings as a preset with the <strong>presets</strong> menu (the hamburger icon) at the module&#x27;s top right.</p>
+<blockquote>Free software, professional results.</blockquote>
+<h2>Your challenge</h2>
+<p>Add a second instance of the exposure module, mask it with a drawn gradient over the sky and darken it slightly. Remove a dust spot with retouch, then export a 2000 pixel sRGB JPEG.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/darktable-editing-order/"><small>Previous</small>darktable: a sensible editing order</a><a href="/learn/gimp-getting-started/" style="text-align:right"><small>Next</small>GIMP: getting started</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

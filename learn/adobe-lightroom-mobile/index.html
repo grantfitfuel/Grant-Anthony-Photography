@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adobe 7: Lightroom on your phone, tablet and the web: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="Lightroom (the cloud version) works the same way on a phone, a tablet, a computer and in a web browser, and it can sync with Lightroom Classic.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/adobe-lightroom-mobile/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Adobe 7: Lightroom on your phone, tablet and the web: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="Lightroom (the cloud version) works the same way on a phone, a tablet, a computer and in a web browser, and it can sync with Lightroom Classic.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/adobe-lightroom-mobile/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/storm-over-the-dunes.jpg">
+<meta property="og:image:width" content="1498">
+<meta property="og:image:height" content="999">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adobe 7: Lightroom on your phone, tablet and the web: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="Lightroom (the cloud version) works the same way on a phone, a tablet, a computer and in a web browser, and it can sync with Lightroom Classic.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/storm-over-the-dunes.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/adobe-lightroom-mobile/#lesson",
+   "url": "https://grantanthony.co.uk/learn/adobe-lightroom-mobile/",
+   "headline": "Adobe 7: Lightroom on your phone, tablet and the web",
+   "description": "Lightroom (the cloud version) works the same way on a phone, a tablet, a computer and in a web browser, and it can sync with Lightroom Classic.",
+   "image": "https://grantanthony.co.uk/images/storm-over-the-dunes.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Adobe 7: Lightroom on your phone, tablet and the web",
+     "item": "https://grantanthony.co.uk/learn/adobe-lightroom-mobile/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>Adobe 7: Lightroom on your phone, tablet and the web</h1>
+<p class="lede">Lightroom (the cloud version) works the same way on a phone, a tablet, a computer and in a web browser, and it can sync with Lightroom Classic.</p>
+<figure><img src="/images/storm-over-the-dunes.jpg" srcset="/images/thumbs/storm-over-the-dunes.jpg 1000w, /images/storm-over-the-dunes.jpg 1498w" sizes="(max-width: 760px) 100vw, 760px" width="1498" height="999" alt="Storm over the dunes. Namibia. A twisted, leafless tree stands in front of orange dunes, while a purple storm sky gathers behind. The bright ground against the dark cloud is down to the weather, not the landscape." decoding="async"><figcaption><a href="/photo/storm-over-the-dunes/">Storm over the dunes</a> &middot; Namibia</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/adobe-lightroom-mobile">Open the interactive lesson</a></div>
+<p>Adobe makes two Lightroom apps. Lightroom Classic lives on your computer. <strong>Lightroom</strong> (sometimes called Lightroom CC or Lightroom mobile) keeps your photographs in Adobe&#x27;s cloud and works on a phone, tablet, computer and at lightroom.adobe.com.</p>
+<p>The sliders are the same in both, so everything in the editing order lesson applies here too.</p>
+<h2>Getting started on a phone</h2>
+<ol><li>Install <strong>Lightroom</strong> from your phone&#x27;s app store and open it</li><li>Sign in with the same Adobe account you use for Lightroom Classic</li><li>To bring in photographs from your phone, tap the <strong>add photos</strong> button (a picture with a +, usually at the bottom right), choose <strong>From Camera Roll</strong> (or Device), select the photographs and tap <strong>Add</strong></li><li>You can also turn on <strong>Auto Add</strong> in the app&#x27;s settings, so every new phone photograph is added automatically</li></ol>
+<h2>Using Lightroom on its own</h2>
+<p>If you mostly shoot on a phone, or want one app everywhere, Lightroom on its own is a good choice:</p>
+<ul><li>Photographs you add are uploaded to the cloud and appear on every device signed in to your account</li><li>Organise them in <strong>albums</strong> (like collections). Tap <strong>+</strong> beside Albums to make one, then add photographs to it</li><li>Search by content, such as &quot;dog&quot; or &quot;beach&quot;, without adding keywords</li><li>Cloud storage is limited by your plan, so keep an eye on it if you shoot a lot of RAW</li></ul>
+<h2>Using it alongside Lightroom Classic</h2>
+<p>If Classic is your main library, Lightroom becomes a way to edit and show photographs away from the computer.</p>
+<p>### Turning on sync</p>
+<ol><li>In Lightroom Classic, click the <strong>sync icon</strong> (a cloud) at the top right of the window and choose <strong>Start Syncing</strong></li><li>Sign in with your Adobe account if asked. The sync settings are also in Preferences (Settings on newer Macs), on the <strong>Lightroom Sync</strong> tab</li></ol>
+<p>### Choosing what to sync</p>
+<ol><li>In the <strong>Library</strong> module, find your <strong>Collections</strong> in the left panels</li><li>Right-click a collection and choose <strong>Sync with Lightroom</strong>, or tick <strong>Sync with Lightroom</strong> when you create a new collection. A sync icon appears beside its name</li><li>On your phone it appears as an album with the same name</li></ol>
+<p>Classic sends small previews and your edits, not your full original files, so syncing uses far less cloud space than uploading the photographs themselves.</p>
+<p>### What comes back</p>
+<ul><li>Edits made on the phone sync back into the Classic catalog</li><li>Photographs added on the phone download into Classic automatically and appear in the <strong>All Synced Photographs</strong> collection. To choose which folder they land in, open the <strong>Lightroom Sync</strong> tab in Preferences and set <strong>Location</strong></li></ul>
+<h2>Editing on a phone, step by step</h2>
+<p>1. Open an album and tap a photograph<br>2. Tap <strong>Edit</strong> (the sliders icon). The panels sit in a row along the bottom; swipe left to see more<br>3. Work through them in this order:<br>   - <strong>Crop:</strong> drag the corners, rotate with the dial, tap <strong>Auto</strong> to straighten<br>   - <strong>Presets</strong> or <strong>Profiles:</strong> choose a starting look, such as Adobe Color<br>   - <strong>Light:</strong> Exposure, Contrast, Highlights, Shadows, Whites, Blacks. Tap <strong>Curve</strong> for the tone curve<br>   - <strong>Color:</strong> White balance (tap the eyedropper and touch something neutral), Vibrance, Saturation. Tap <strong>Mix</strong> for single colours, <strong>Grading</strong> for tinting<br>   - <strong>Effects:</strong> Texture, Clarity, Dehaze, Vignette, Grain<br>   - <strong>Masking:</strong> tap it, then <strong>Subject</strong>, <strong>Sky</strong> or <strong>Background</strong>, or <strong>Brush</strong>, <strong>Linear</strong> or <strong>Radial</strong>. The same sliders appear for just that area. Tap the tick to finish<br>   - <strong>Detail:</strong> Sharpening and Noise Reduction. Pinch to zoom in first<br>   - <strong>Optics:</strong> tick Remove Chromatic Aberration and Enable Lens Corrections<br>   - <strong>Geometry:</strong> Upright, to straighten buildings<br>4. <strong>Press and hold</strong> the photograph to see the original. <strong>Double-tap</strong> a slider to reset it<br>5. Tap the undo arrow at the top if something goes wrong</p>
+<p>### Copying an edit</p>
+<p>Tap the <strong>three dots</strong> at the top right, choose <strong>Copy Settings</strong>, tick what to copy and tap the tick. Open the next photograph, tap the three dots and choose <strong>Paste Settings</strong>.</p>
+<p>The names and positions of buttons shift a little between versions and between phones and tablets. If something is not where described, look for its name.</p>
+<p>The Editing on a phone lesson has more tips for small screens.</p>
+<blockquote>The best editing app is the one you have with you.</blockquote>
+<h2>Your challenge</h2>
+<p>Sync one collection from Lightroom Classic, then edit one of its photographs on your phone. Open Classic again and check the edit has arrived. If you only use your phone, edit a photograph in Lightroom using the panels in the order shown here.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/adobe-masks/"><small>Previous</small>Adobe 6: Local edits with masks</a><a href="/learn/adobe-round-trip/" style="text-align:right"><small>Next</small>Adobe 8: Taking a photograph into Photoshop</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

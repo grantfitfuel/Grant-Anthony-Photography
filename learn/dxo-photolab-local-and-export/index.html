@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DxO PhotoLab: local adjustments and export: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="Control points, gradients, AI masks and the repair tool, then exporting a finished JPEG or a clean DNG for Lightroom.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/dxo-photolab-local-and-export/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="DxO PhotoLab: local adjustments and export: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="Control points, gradients, AI masks and the repair tool, then exporting a finished JPEG or a clean DNG for Lightroom.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/dxo-photolab-local-and-export/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/medium/loch-maree-muzx0s79fsh.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1600">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DxO PhotoLab: local adjustments and export: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="Control points, gradients, AI masks and the repair tool, then exporting a finished JPEG or a clean DNG for Lightroom.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/medium/loch-maree-muzx0s79fsh.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/dxo-photolab-local-and-export/#lesson",
+   "url": "https://grantanthony.co.uk/learn/dxo-photolab-local-and-export/",
+   "headline": "DxO PhotoLab: local adjustments and export",
+   "description": "Control points, gradients, AI masks and the repair tool, then exporting a finished JPEG or a clean DNG for Lightroom.",
+   "image": "https://grantanthony.co.uk/images/medium/loch-maree-muzx0s79fsh.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "DxO PhotoLab: local adjustments and export",
+     "item": "https://grantanthony.co.uk/learn/dxo-photolab-local-and-export/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>DxO PhotoLab: local adjustments and export</h1>
+<p class="lede">Control points, gradients, AI masks and the repair tool, then exporting a finished JPEG or a clean DNG for Lightroom.</p>
+<figure><img src="/images/medium/loch-maree-muzx0s79fsh.jpg" srcset="/images/thumbs/loch-maree-muzx0s79fsh.jpg 1000w, /images/medium/loch-maree-muzx0s79fsh.jpg 1600w, /images/loch-maree-muzx0s79fsh.jpg 2560w" sizes="(max-width: 760px) 100vw, 760px" width="2560" height="2560" alt="Loch Maree. Loch Maree, Wester Ross. A small island of Scots pines, shot straight into the sun. f/16 turns the sun into a star, and a 20-second exposure smooths the loch into a soft sheen around the rocks. Black and white, because the light and the shapes were the whole story." decoding="async"><figcaption><a href="/photo/loch-maree-muzx0s79fsh/">Loch Maree</a> &middot; Loch Maree, Wester Ross</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/dxo-photolab-local-and-export">Open the interactive lesson</a></div>
+<h2>Local adjustments</h2>
+<p>1. Open <strong>Local Adjustments</strong> (a palette or tab in the editing panels on recent versions; a toolbar button on older ones)<br>2. Choose a tool from the list that appears (on older versions, right-click the photograph for a tool wheel):<br>   - <strong>Control Point:</strong> click on the subject. A circle appears; drag its edge to set the size. PhotoLab finds similar colours and tones within the circle and applies the change only to those. Use the small sliders beside the point, or the panel on the right, to change brightness, contrast, saturation and more. This is DxO&#x27;s famous U Point technology<br>   - <strong>Control Line:</strong> like a control point, drawn as a line. Good for skies<br>   - <strong>Graduated Filter:</strong> drag down from the top for a sky<br>   - <strong>Brush</strong> and <strong>Auto Brush:</strong> paint where you want the effect. Auto Brush follows edges<br>   - <strong>Control Brush</strong> (version 10): a control point you paint on, so the selection follows your brush<br>   - <strong>AI masks:</strong> recent versions select the subject, people (even eyes, lips and skin) and other areas for you. Version 10 adds <strong>depth masks</strong>, which select by distance, such as just the background<br>3. Use the sliders for that mask (brightness, contrast, saturation and more)<br>4. Each mask is listed in the Local Adjustments panel; click its eye to hide it</p>
+<p>### Dodge and burn</p>
+<p>A control point on the subject with brightness raised slightly, and a brush at low opacity with brightness lowered on bright edges, guide the eye. Small amounts.</p>
+<h2>Repair</h2>
+<p>Click the <strong>Repair</strong> tool (the plaster) in the top toolbar. Paint over dust or a small distraction. Choose <strong>Clone</strong> or <strong>Repair</strong> mode; drag the source circle if PhotoLab picks a poor area. Version 10 adds automatic AI dust removal. For big removals, send the photograph to Photoshop, Affinity or GIMP (version 10 has a button to send it straight to Affinity).</p>
+<h2>Export</h2>
+<p>1. Select the photographs in the filmstrip<br>2. Click <strong>Export to Disk</strong> (at the bottom right of the window, or in the <strong>File</strong> menu)<br>3. Choose an option or create a new one:<br>   - <strong>Format:</strong> JPEG, quality around 90<br>   - <strong>ICC Profile:</strong> sRGB<br>   - <strong>Resize:</strong> tick it and set the long edge, such as 2000 pixels<br>   - <strong>Destination folder</strong> and <strong>suffix</strong><br>4. Click <strong>Export</strong></p>
+<p>### DNG for another program</p>
+<p>To use DxO&#x27;s noise reduction and lens corrections and then finish in Lightroom, export as <strong>DNG</strong> with only denoising and optical corrections applied (the exact option name varies by version). You get a clean RAW-like file that Lightroom treats like your original. DxO sells the same feature on its own as PureRAW.</p>
+<p>Check each competition&#x27;s rules for size and naming. The Exporting for screen and print lesson goes into more detail.</p>
+<blockquote>Clean files in, careful edits, clean files out.</blockquote>
+<h2>Your challenge</h2>
+<p>Use a control point to lift the brightness of your main subject, and a graduated filter to darken the sky. Then export one JPEG for a competition and one DNG to finish in another program.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/dxo-photolab-editing-order/"><small>Previous</small>DxO PhotoLab: a sensible editing order</a><a href="/learn/luminar-getting-started/" style="text-align:right"><small>Next</small>Luminar: getting started and editing</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

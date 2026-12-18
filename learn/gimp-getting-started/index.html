@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GIMP: getting started: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="GIMP is the free, open source answer to Photoshop. How to install it, find your way around, and make basic tonal and colour corrections.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/gimp-getting-started/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="GIMP: getting started: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="GIMP is the free, open source answer to Photoshop. How to install it, find your way around, and make basic tonal and colour corrections.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/gimp-getting-started/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/medium/spiral.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1067">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GIMP: getting started: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="GIMP is the free, open source answer to Photoshop. How to install it, find your way around, and make basic tonal and colour corrections.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/medium/spiral.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/gimp-getting-started/#lesson",
+   "url": "https://grantanthony.co.uk/learn/gimp-getting-started/",
+   "headline": "GIMP: getting started",
+   "description": "GIMP is the free, open source answer to Photoshop. How to install it, find your way around, and make basic tonal and colour corrections.",
+   "image": "https://grantanthony.co.uk/images/medium/spiral.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "GIMP: getting started",
+     "item": "https://grantanthony.co.uk/learn/gimp-getting-started/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>GIMP: getting started</h1>
+<p class="lede">GIMP is the free, open source answer to Photoshop. How to install it, find your way around, and make basic tonal and colour corrections.</p>
+<figure><img src="/images/medium/spiral.jpg" srcset="/images/thumbs/spiral.jpg 1000w, /images/medium/spiral.jpg 1600w, /images/spiral.jpg 2576w" sizes="(max-width: 760px) 100vw, 760px" width="2576" height="1718" alt="Spiral. Hamburg, looking straight up. Concentric rings and radiating beams lead the eye to a disc of light dotted with small openings, in the exact centre of the frame. In black and white it becomes pure pattern." decoding="async"><figcaption><a href="/photo/spiral/">Spiral</a> &middot; Hamburg</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/gimp-getting-started">Open the interactive lesson</a></div>
+<p>GIMP (the GNU Image Manipulation Program) is free and runs on Windows, Mac and Linux. Version 3, released in 2025, brought a cleaner look and, at last, <strong>non-destructive filters</strong>: adjustments that can be changed later. It does the job of Photoshop for photographers: layers, retouching, combining photographs.</p>
+<p>It does not process RAW files itself. Use darktable (also free) or another RAW editor first, then open the result in GIMP. If darktable or RawTherapee is installed, GIMP will hand RAW files to it automatically.</p>
+<h2>Getting it</h2>
+<p>Download it from <strong>gimp.org</strong> and install it as usual. On a Mac, if it will not open the first time, right-click the app and choose <strong>Open</strong>.</p>
+<h2>The layout</h2>
+<ul><li><strong>Left: the Toolbox.</strong> One icon per tool group. Click and hold (or right-click) an icon to see the tools in its group. Hover for names and shortcut keys</li><li><strong>Under the Toolbox: Tool Options.</strong> The settings for the chosen tool, such as brush size and opacity</li><li><strong>Right: the docks.</strong> <strong>Layers</strong> is the most important. If anything is missing, find it under the <strong>Windows, Dockable Dialogs</strong> menu</li><li><strong>Middle:</strong> the photograph</li></ul>
+<p>If you lose the layout, choose <strong>Windows, Hide Docks</strong> (Tab) to toggle them, or reset it in <strong>Edit, Preferences, Window Management</strong>.</p>
+<h2>Opening, zooming and undoing</h2>
+<ul><li><strong>File, Open</strong> (Ctrl+O, Cmd+O on a Mac)</li><li><strong>1</strong> shows 100%; <strong>Shift+Ctrl+J</strong> (Shift+Cmd+J) fits the photograph to the window</li><li>Hold the <strong>Space bar</strong> and move the mouse to pan</li><li><strong>Ctrl+Z</strong> (Cmd+Z) undoes. <strong>Edit, Undo History</strong> lists every step</li></ul>
+<h2>Basic corrections</h2>
+<p>All are in the <strong>Colors</strong> menu:</p>
+<ul><li><strong>Levels:</strong> drag the black and white triangles under the histogram in to the ends of the graph. This sets the darkest and brightest points</li><li><strong>Curves:</strong> drag the middle of the line up to brighten, down to darken. A gentle S shape adds contrast</li><li><strong>Color Temperature</strong> or <strong>Color Balance:</strong> to correct a colour cast</li><li><strong>Hue-Saturation</strong> and <strong>Saturation</strong></li></ul>
+<p>### Changing them later (GIMP 3)</p>
+<p>In GIMP 3 most of these are applied as <strong>non-destructive filters</strong>. In the Layers panel an <strong>Fx</strong> icon appears beside the layer. Click it to see the filters, switch them off with their eye icon, or double-click one to change its settings. If you want the old behaviour, tick <strong>Merge Filters</strong> in the filter&#x27;s window.</p>
+<h2>Saving and exporting</h2>
+<p>GIMP keeps two things separate:</p>
+<ul><li><strong>File, Save</strong> saves a GIMP file (ending .xcf) with all its layers, to change later</li><li><strong>File, Export As</strong> (Shift+Ctrl+E, Shift+Cmd+E on a Mac) makes a JPEG, PNG or TIFF. Type the file name ending .jpg, click <strong>Export</strong>, then set <strong>Quality</strong> to around 90</li></ul>
+<p>If GIMP warns about unsaved changes after you export, that is only the .xcf file; your JPEG is safe.</p>
+<blockquote>Free does not mean basic. It means yours.</blockquote>
+<h2>Your challenge</h2>
+<p>Open a JPEG in GIMP. Make a Curves adjustment, then open it again from the Layers panel and change it. Export the result as a JPEG with a new name, keeping the original.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/darktable-masks-and-export/"><small>Previous</small>darktable: masks, retouch and export</a><a href="/learn/gimp-layers-and-cleanup/" style="text-align:right"><small>Next</small>GIMP: layers, clean-up and export</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

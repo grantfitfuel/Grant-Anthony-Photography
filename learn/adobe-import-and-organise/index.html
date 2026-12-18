@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adobe 3: Importing and organising in Lightroom Classic: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="Set up the catalog once, import the same way every time, and you will always find a photograph again.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/adobe-import-and-organise/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Adobe 3: Importing and organising in Lightroom Classic: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="Set up the catalog once, import the same way every time, and you will always find a photograph again.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/adobe-import-and-organise/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/storm-over-the-dunes.jpg">
+<meta property="og:image:width" content="1498">
+<meta property="og:image:height" content="999">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adobe 3: Importing and organising in Lightroom Classic: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="Set up the catalog once, import the same way every time, and you will always find a photograph again.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/storm-over-the-dunes.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/adobe-import-and-organise/#lesson",
+   "url": "https://grantanthony.co.uk/learn/adobe-import-and-organise/",
+   "headline": "Adobe 3: Importing and organising in Lightroom Classic",
+   "description": "Set up the catalog once, import the same way every time, and you will always find a photograph again.",
+   "image": "https://grantanthony.co.uk/images/storm-over-the-dunes.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Adobe 3: Importing and organising in Lightroom Classic",
+     "item": "https://grantanthony.co.uk/learn/adobe-import-and-organise/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>Adobe 3: Importing and organising in Lightroom Classic</h1>
+<p class="lede">Set up the catalog once, import the same way every time, and you will always find a photograph again.</p>
+<figure><img src="/images/storm-over-the-dunes.jpg" srcset="/images/thumbs/storm-over-the-dunes.jpg 1000w, /images/storm-over-the-dunes.jpg 1498w" sizes="(max-width: 760px) 100vw, 760px" width="1498" height="999" alt="Storm over the dunes. Namibia. A twisted, leafless tree stands in front of orange dunes, while a purple storm sky gathers behind. The bright ground against the dark cloud is down to the weather, not the landscape." decoding="async"><figcaption><a href="/photo/storm-over-the-dunes/">Storm over the dunes</a> &middot; Namibia</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/adobe-import-and-organise">Open the interactive lesson</a></div>
+<p>Lightroom Classic is only as good as its organisation. Ten minutes of setting up now saves hours of hunting later.</p>
+<h2>How Classic stores things</h2>
+<p>Two separate things work together:</p>
+<ul><li><strong>Your photographs</strong> live in ordinary folders on your computer or an external drive</li><li><strong>The catalog</strong> (a file ending .lrcat) records where each photograph is, plus every rating, keyword and edit</li></ul>
+<p>The catalog does not contain your photographs. If you move or rename folders outside Lightroom, it loses track of them and shows a question mark. Always move and rename from inside Lightroom&#x27;s <strong>Folders</strong> panel (left side of the Library module).</p>
+<p>Use one catalog for everything. The first time you open Lightroom Classic it creates one for you, which is fine. A single catalog comfortably holds hundreds of thousands of photographs.</p>
+<h2>Your first import, step by step</h2>
+<p>1. Put your memory card in the computer (or plug in the camera). Lightroom Classic may open the Import window by itself. If not, go to the <strong>Library</strong> module (press <strong>G</strong>) and click <strong>Import</strong> at the bottom of the left panels, or press <strong>Ctrl+Shift+I</strong> (Cmd+Shift+I on a Mac)<br>2. <strong>Left side, &quot;From&quot;:</strong> click your memory card. If you cannot see it, click the name at the top left and choose it from the list<br>3. <strong>Top middle:</strong> click <strong>Copy</strong>. This copies photographs off the card. (Use <strong>Add</strong> instead for photographs already on your computer: it leaves them where they are)<br>4. <strong>Middle:</strong> thumbnails of everything on the card. Ticked ones will be imported. Untick any you do not want, or tick <strong>New Photos</strong> at the top so only photographs you have not imported before are shown<br>5. <strong>Right side,</strong> work down the panels:<br>   - <strong>File Handling:</strong> set Build Previews to <strong>Standard</strong>. Tick <strong>Don&#x27;t Import Suspected Duplicates</strong>. Tick <strong>Build Smart Previews</strong> if your photographs will live on an external drive, so you can still edit when it is unplugged<br>   - <strong>Apply During Import:</strong> in <strong>Metadata</strong>, choose <strong>New</strong>. Type your name in Creator and your copyright, such as &quot;© 2026 Your Name&quot;, in Copyright. Give it a name such as &quot;My copyright&quot; and click <strong>Create</strong>. In <strong>Keywords</strong>, type a couple of words, such as the place<br>   - <strong>Destination:</strong> click the folder that will hold all your photographs, such as Pictures, then Photographs. Set <strong>Organize</strong> to <strong>By date</strong> and choose a date format such as 2026/2026-11-23. Folders by date never need rethinking, unlike folders by subject<br>6. <strong>Bottom middle:</strong> open the <strong>Import Preset</strong> menu and choose <strong>Save Current Settings as New Preset</strong>. Call it &quot;Memory card&quot;. Next time, choose it and every setting above is filled in<br>7. Click <strong>Import</strong> at the bottom right</p>
+<p>The photographs appear in the grid as they arrive. Eject the card only when the progress bar at the top left has finished.</p>
+<h2>Finding things again</h2>
+<p>All of these are in the <strong>Library</strong> module.</p>
+<p>### Keywords</p>
+<ol><li>Select the photographs. Click the first, then <strong>Shift-click</strong> the last to select a run, or <strong>Ctrl-click</strong> (Cmd-click) to pick them one by one. <strong>Ctrl+A</strong> (Cmd+A) selects everything showing</li><li>In the right panels, open <strong>Keywording</strong></li><li>Click in the box that says &quot;Click here to add keywords&quot;, type words separated by commas, such as &quot;Arran, Glen Rosa, mountains&quot;, and press Enter</li></ol>
+<p>A few per shoot is enough: place, subject, event.</p>
+<p>### Collections</p>
+<p>A collection is a group of photographs from anywhere in your library, such as &quot;Autumn competition 2026&quot;. A photograph can be in many collections without being copied.</p>
+<ol><li>Select the photographs</li><li>In the left panels, find <strong>Collections</strong> and click the <strong>+</strong> at its right</li><li>Choose <strong>Create Collection</strong>, type a name, tick <strong>Include selected photos</strong> and click <strong>Create</strong></li></ol>
+<p>To add more later, drag photographs onto the collection&#x27;s name.</p>
+<p>A <strong>smart collection</strong> fills itself by rule. Click the same <strong>+</strong>, choose <strong>Create Smart Collection</strong>, and set a rule such as &quot;Rating is 5 stars&quot;.</p>
+<p>### Searching</p>
+<p>In the grid (press <strong>G</strong>), press <strong>\</strong> (backslash) to show the <strong>Library Filter</strong> bar across the top. Click <strong>Text</strong> to search by keyword or file name, or <strong>Attribute</strong> to show only picks or star ratings.</p>
+<h2>Backups</h2>
+<p>Two separate backups are needed:</p>
+<ol><li><strong>The catalog.</strong> Open <strong>Catalog Settings</strong>: on Windows it is in the <strong>Edit</strong> menu; on a Mac, in the <strong>Lightroom Classic</strong> menu. On the <strong>General</strong> tab, set Back up catalog to <strong>Once a week, when exiting Lightroom</strong>. When you close Lightroom on backup day, click <strong>Back Up</strong></li><li><strong>The photographs.</strong> The catalog backup does not include them. Copy your Photographs folder to a second drive, and ideally keep a third copy somewhere else, such as cloud storage or a drive at a friend&#x27;s house</li></ol>
+<p>The Organising and backing up lesson goes into this in more detail.</p>
+<blockquote>If you cannot find a photograph, you do not really have it.</blockquote>
+<h2>Your challenge</h2>
+<p>Create an import preset that copies photographs into a dated folder, adds your copyright and a couple of general keywords. Use it for your next card. Then check that your catalog backs up automatically, and that your photographs themselves are backed up somewhere else.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/adobe-finding-your-way/"><small>Previous</small>Adobe 2: Finding your way around the apps</a><a href="/learn/adobe-pick-your-best/" style="text-align:right"><small>Next</small>Adobe 4: Picking your best photographs</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

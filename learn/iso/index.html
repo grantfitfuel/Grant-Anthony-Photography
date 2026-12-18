@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ISO and noise in practice: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="What ISO does, when to raise it, how to use Auto ISO, and why a slightly grainy sharp photo beats a clean blurry one.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/iso/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="ISO and noise in practice: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="What ISO does, when to raise it, how to use Auto ISO, and why a slightly grainy sharp photo beats a clean blurry one.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/iso/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/bedruthan-steps-mwtqxv6qzgr.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1067">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ISO and noise in practice: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="What ISO does, when to raise it, how to use Auto ISO, and why a slightly grainy sharp photo beats a clean blurry one.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/bedruthan-steps-mwtqxv6qzgr.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/iso/#lesson",
+   "url": "https://grantanthony.co.uk/learn/iso/",
+   "headline": "ISO and noise in practice",
+   "description": "What ISO does, when to raise it, how to use Auto ISO, and why a slightly grainy sharp photo beats a clean blurry one.",
+   "image": "https://grantanthony.co.uk/images/bedruthan-steps-mwtqxv6qzgr.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Camera basics"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ISO and noise in practice",
+     "item": "https://grantanthony.co.uk/learn/iso/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Camera basics</p>
+<h1>ISO and noise in practice</h1>
+<p class="lede">What ISO does, when to raise it, how to use Auto ISO, and why a slightly grainy sharp photo beats a clean blurry one.</p>
+<figure><img src="/images/bedruthan-steps-mwtqxv6qzgr.jpg" srcset="/images/thumbs/bedruthan-steps-mwtqxv6qzgr.jpg 1000w, /images/bedruthan-steps-mwtqxv6qzgr.jpg 1600w" sizes="(max-width: 760px) 100vw, 760px" width="1600" height="1067" alt="Bedruthan Steps. The sun setting over the Atlantic at Bedruthan Steps on the north Cornish coast. Rock stacks stand on the beach as the waves wash in, and wild flowers along the clifftop catch the last of the light." decoding="async"><figcaption><a href="/photo/bedruthan-steps-mwtqxv6qzgr/">Bedruthan Steps</a> &middot; Bedruthan Steps, Cornwall</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/iso">Open the interactive lesson</a></div>
+<p>ISO controls how much the camera brightens the light it receives. Raising the ISO lets you take photos in darker conditions, or use a faster shutter speed, at the cost of some grain, called <strong>noise</strong>.</p>
+<h2>The tips in brief</h2>
+<ul><li>Use the <strong>lowest ISO</strong> that still gives you a fast enough shutter speed</li><li>In good light: ISO 100 to 400. Indoors: 800 to 3200. Night handheld: 3200 to 6400 and up</li><li><strong>A sharp, slightly noisy photo is better than a blurred clean one</strong></li><li><strong>Auto ISO</strong> with a minimum shutter speed is a great everyday setting</li><li>Do not underexpose to keep the ISO low: it makes noise worse</li></ul>
+<h2>What ISO does</h2>
+<p>Each doubling of ISO (100, 200, 400, 800, 1600) doubles the brightness. That lets you use a shutter speed twice as fast, or an aperture one step narrower, for the same result.</p>
+<p>Most cameras start at <strong>ISO 100</strong> (some at 64 or 200). That gives the cleanest result with the most detail and colour.</p>
+<h2>Noise</h2>
+<p>At high ISO, photos show speckles and blotchy colour, especially in the shadows and plain areas like sky. How much depends on the camera: larger sensors and newer models handle high ISO far better than older or smaller ones. Many modern cameras give perfectly usable results at ISO 3200 to 6400.</p>
+<p>Editing software, including Lightroom&#x27;s Denoise and similar tools in other programs, can remove much of the noise afterwards. It cannot fix blur.</p>
+<figure><img src="/images/bedruthan-steps-mwtqxv6qzgr.jpg" srcset="/images/thumbs/bedruthan-steps-mwtqxv6qzgr.jpg 1000w, /images/bedruthan-steps-mwtqxv6qzgr.jpg 1600w" sizes="(max-width: 760px) 100vw, 760px" width="1600" height="1067" alt="Bedruthan Steps. The sun setting over the Atlantic at Bedruthan Steps on the north Cornish coast. Rock stacks stand on the beach as the waves wash in, and wild flowers along the clifftop catch the last of the light." loading="lazy" decoding="async"><figcaption><a href="/photo/bedruthan-steps-mwtqxv6qzgr/">Bedruthan Steps</a> &middot; Bedruthan Steps, Cornwall<br>24 mm &middot; f/8 &middot; 1/400 s &middot; ISO 4000</figcaption></figure>
+<h2>Auto ISO</h2>
+<p>With <strong>Auto ISO</strong>, the camera raises the ISO only when it needs to. On most cameras you can also set:</p>
+<ul><li><strong>Maximum ISO:</strong> the highest you are happy with, for example 6400</li><li><strong>Minimum shutter speed:</strong> the slowest speed before the ISO starts rising, for example 1/125 for people. Some cameras offer an &quot;Auto&quot; setting here that follows your lens&#x27;s focal length.</li></ul>
+<p>In Aperture Priority (A or Av) with Auto ISO, you choose the aperture, and the camera keeps the shutter speed fast enough and raises the ISO when needed. It is one of the most useful setups for beginners.</p>
+<p>In <strong>Manual</strong> mode with Auto ISO, you choose aperture and shutter speed, and the ISO adjusts to get the right brightness. Exposure compensation still works this way on most cameras.</p>
+<h2>Expose properly</h2>
+<p>It is tempting to keep the ISO low and brighten a dark photo later. In practice that usually gives <strong>more</strong> noise than raising the ISO in the first place. Get the brightness right in the camera.</p>
+<h2>When to keep ISO low</h2>
+<ul><li>On a tripod, where a slow shutter speed does not matter</li><li>For landscapes and architecture where you want the finest detail</li><li>In bright sunshine, where there is plenty of light</li></ul>
+<h2>Your challenge</h2>
+<p>Indoors in the evening, photograph the same scene at ISO 100, 400, 1600, 3200 and 6400, keeping the photo the same brightness each time. View them full size on a computer and find the highest ISO you are happy with on your camera.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/shutter-speed/"><small>Previous</small>Shutter speed: freezing and blurring movement</a><a href="/learn/metering/" style="text-align:right"><small>Next</small>Metering and exposure compensation</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>

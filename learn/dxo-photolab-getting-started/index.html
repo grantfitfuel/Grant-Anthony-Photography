@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DxO PhotoLab: getting started: a photography lesson | Grant C Anthony</title>
+<meta name="description" content="DxO PhotoLab is a RAW editor known for its lens corrections and outstanding noise reduction. How it is laid out and how to start.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grantanthony.co.uk/learn/dxo-photolab-getting-started/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grant C Anthony">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="DxO PhotoLab: getting started: a photography lesson | Grant C Anthony">
+<meta property="og:description" content="DxO PhotoLab is a RAW editor known for its lens corrections and outstanding noise reduction. How it is laid out and how to start.">
+<meta property="og:url" content="https://grantanthony.co.uk/learn/dxo-photolab-getting-started/">
+<meta property="og:image" content="https://grantanthony.co.uk/images/medium/loch-maree-muzx0s79fsh.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1600">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DxO PhotoLab: getting started: a photography lesson | Grant C Anthony">
+<meta name="twitter:description" content="DxO PhotoLab is a RAW editor known for its lens corrections and outstanding noise reduction. How it is laid out and how to start.">
+<meta name="twitter:image" content="https://grantanthony.co.uk/images/medium/loch-maree-muzx0s79fsh.jpg">
+<meta name="theme-color" content="#0D0D0E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+body{background:var(--bg);color:var(--fg)}
+.nav{background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sp{max-width:760px;margin:0 auto;padding:calc(clamp(56px,9vw,120px) + 36px) var(--gut) 72px}
+.sp.wide{max-width:1100px}
+.sp h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.sp .lede{font-size:clamp(18px,2.2vw,21px);line-height:1.55;color:var(--fg);opacity:.9;margin:0 0 30px;max-width:62ch}
+.sp h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:46px 0 14px;text-wrap:balance}
+.sp p,.sp li{line-height:1.7;opacity:.9}
+.sp ul,.sp ol{padding-left:22px}.sp li{margin:0 0 8px}
+.sp blockquote{margin:40px 0;padding:0 0 0 22px;border-left:2px solid var(--accent);font-family:var(--display);font-size:clamp(22px,3vw,28px);line-height:1.3}
+.sp figure{margin:34px 0}
+.sp figure img{display:block;width:100%;height:auto;border-radius:4px;background:var(--bg3)}
+.sp figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.sp figcaption a{color:var(--fg)}
+.sp a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;border:1px solid var(--line2);border-radius:6px;padding:16px 18px;margin:0 0 34px}
+.cta p{margin:0;flex:1 1 260px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.demo{border:1px dashed var(--line2);border-radius:6px;padding:14px 16px;margin:28px 0;font-size:15px}
+.demo b{color:var(--accent);font-weight:500}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;font-size:15px}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:22px;font-size:15px}
+.pn a{text-decoration:none;color:var(--fg)}.pn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topic{margin:44px 0 0}.topic h2{margin-top:0}
+.sp .ll{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.ll a{display:block;text-decoration:none;color:var(--fg);padding:14px 0;border-bottom:1px solid var(--line)}
+.ll b{font-family:var(--display);font-weight:400;font-size:22px;display:block}.ll span{font-size:15px;color:var(--muted)}
+.photo-full{margin:0 0 26px}.photo-full img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:var(--bg2);border-radius:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.tags span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantanthony.co.uk/#person",
+   "name": "Grant C Anthony",
+   "url": "https://grantanthony.co.uk/"
+  },
+  {
+   "@type": [
+    "Article",
+    "LearningResource"
+   ],
+   "@id": "https://grantanthony.co.uk/learn/dxo-photolab-getting-started/#lesson",
+   "url": "https://grantanthony.co.uk/learn/dxo-photolab-getting-started/",
+   "headline": "DxO PhotoLab: getting started",
+   "description": "DxO PhotoLab is a RAW editor known for its lens corrections and outstanding noise reduction. How it is laid out and how to start.",
+   "image": "https://grantanthony.co.uk/images/medium/loch-maree-muzx0s79fsh.jpg",
+   "author": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "publisher": {
+    "@id": "https://grantanthony.co.uk/#person"
+   },
+   "inLanguage": "en-GB",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "about": "Editing apps"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lessons",
+     "item": "https://grantanthony.co.uk/learn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "DxO PhotoLab: getting started",
+     "item": "https://grantanthony.co.uk/learn/dxo-photolab-getting-started/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/" aria-label="Grant C Anthony, home"><img class="sig-nav" src="/assets/signature-sm.png" alt="Grant C Anthony" width="800" height="311"></a>
+  <div class="nav-links">
+    <a href="/#work">Work</a>
+    <a href="/learn/">Learn</a>
+    <a href="/#about" class="hide-sm">About</a>
+    <a href="/books/" class="nav-books">Books</a>
+  </div>
+</nav>
+<main class="sp">
+<p class="eyebrow"><a href="/learn/" style="color:inherit;text-decoration:none">Lessons</a> &middot; Editing apps</p>
+<h1>DxO PhotoLab: getting started</h1>
+<p class="lede">DxO PhotoLab is a RAW editor known for its lens corrections and outstanding noise reduction. How it is laid out and how to start.</p>
+<figure><img src="/images/medium/loch-maree-muzx0s79fsh.jpg" srcset="/images/thumbs/loch-maree-muzx0s79fsh.jpg 1000w, /images/medium/loch-maree-muzx0s79fsh.jpg 1600w, /images/loch-maree-muzx0s79fsh.jpg 2560w" sizes="(max-width: 760px) 100vw, 760px" width="2560" height="2560" alt="Loch Maree. Loch Maree, Wester Ross. A small island of Scots pines, shot straight into the sun. f/16 turns the sun into a star, and a 20-second exposure smooths the loch into a soft sheen around the rocks. Black and white, because the light and the shapes were the whole story." decoding="async"><figcaption><a href="/photo/loch-maree-muzx0s79fsh/">Loch Maree</a> &middot; Loch Maree, Wester Ross</figcaption></figure>
+<div class="cta"><p>The interactive version has a quiz, and keeps track of the lessons you have finished.</p><a class="btn" href="/#l/dxo-photolab-getting-started">Open the interactive lesson</a></div>
+<p>DxO PhotoLab, from a French company, is bought outright rather than rented, with paid upgrades for new versions. Version 10 came out in September 2026. It comes in two editions: <strong>Elite</strong> and a cheaper <strong>Essential</strong>, which leaves out some features including DeepPRIME noise reduction and ClearView. There is a free 30-day trial at dxo.com. Recent versions need an up-to-date computer, so check the system requirements before buying. Its strengths are automatic lens corrections, made from DxO&#x27;s own lab tests of each camera and lens, and its <strong>DeepPRIME</strong> noise reduction, which is among the best available. Many photographers use it alongside Lightroom just for those.</p>
+<h2>No importing needed</h2>
+<p>PhotoLab works directly on your folders. There is no separate import step: browse to a folder and your photographs are there. Edits are saved alongside them in small sidecar files (ending .dop) and in PhotoLab&#x27;s own database.</p>
+<h2>The two main tabs</h2>
+<p>Along the top of the window:</p>
+<ul><li><strong>PhotoLibrary:</strong> browse folders, rate photographs and search. Your folders are listed on the left</li><li><strong>Customize:</strong> editing. The photograph in the middle, the editing palettes on the right, and a filmstrip of the folder along the bottom</li></ul>
+<h2>Your first visit</h2>
+<ol><li>Open <strong>PhotoLibrary</strong>, click your Photographs folder on the left, then a shoot inside it</li><li>Double-click a photograph, or click <strong>Customize</strong> at the top</li><li>The first time PhotoLab sees a new camera and lens, it offers to <strong>download the DxO Optics Module</strong>. Click to download it. These modules hold the lens corrections; they are free</li><li>PhotoLab applies a default set of corrections automatically: lens fixes, a little Smart Lighting and noise reduction. That is the starting point</li></ol>
+<h2>Finding your way in Customize</h2>
+<ul><li><strong>Right: the palettes,</strong> grouped as <strong>Light</strong>, <strong>Color</strong>, <strong>Detail</strong>, <strong>Geometry</strong>, <strong>Local Adjustments</strong> and others. Click a palette&#x27;s heading to open or close it. The small icons at the top of the panel filter the palettes by group, and there is a search box to find a tool by name</li><li><strong>Top toolbar:</strong> <strong>Compare</strong> (before and after; press and hold), zoom, crop, horizon and repair tools</li><li><strong>Bottom: the filmstrip.</strong> Click to move between photographs. Stars and picks are set here too</li><li>Each correction has an <strong>on/off switch</strong> beside its name; click it to compare. A curved arrow resets it</li></ul>
+<h2>Undo and history</h2>
+<p><strong>Ctrl+Z</strong> (Cmd+Z on a Mac) undoes. The <strong>History</strong> palette lists each step. To start again, right-click the photograph and choose to reset corrections (or apply the default preset).</p>
+<h2>Ratings</h2>
+<p>In PhotoLibrary, press <strong>1 to 5</strong> for stars, or use <strong>Pick</strong> and <strong>Reject</strong> under each thumbnail. <strong>Projects</strong> (on the left) group photographs from different folders, like collections.</p>
+<blockquote>Let the lens corrections do the dull work. Then make it yours.</blockquote>
+<h2>Your challenge</h2>
+<p>Point PhotoLab at a folder of RAW files and let it download the optics modules for your lenses. Compare one photograph with and without DxO&#x27;s default corrections using the before and after button.</p>
+<nav class="pn" aria-label="More lessons"><a href="/learn/capture-one-layers-and-export/"><small>Previous</small>Capture One: layers, masks and export</a><a href="/learn/dxo-photolab-editing-order/" style="text-align:right"><small>Next</small>DxO PhotoLab: a sensible editing order</a></nav>
+</main>
+<footer class="foot">
+  <span>&copy; Grant C Anthony</span>
+  <span><a href="/" style="text-decoration:none">Photographs</a> &middot; <a href="/learn/" style="text-decoration:none">Lessons</a> &middot; <a href="/copyright.html" style="text-decoration:none">Copyright</a> &middot; <a href="/privacy.html" style="text-decoration:none">Privacy</a> &middot; <a href="/books/" style="text-decoration:none">Books</a></span>
+</footer>
+</body>
+</html>
