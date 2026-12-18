@@ -12,7 +12,7 @@
   let prog = { read: {}, quiz: {} };
   try { const v = JSON.parse(localStorage.getItem(PKEY) || "null"); if (v && typeof v === "object") prog = { read: v.read || {}, quiz: v.quiz || {} }; } catch (e) {}
   const saveProg = () => { try { localStorage.setItem(PKEY, JSON.stringify(prog)); } catch (e) {} };
-  const DEFAULT_PATH = ["exposure-triangle", "reading-the-light", "rule-of-thirds", "horizon-placement", "leading-lines", "composing-a-landscape", "editing-lightly", "organising", "long-exposure", "black-and-white", "street", "exporting"];
+  const DEFAULT_PATH = ["sharp-photos", "camera-modes", "exposure-triangle", "aperture", "shutter-speed", "iso", "focusing", "reading-the-light", "rule-of-thirds", "leading-lines", "composing-a-landscape", "editing-lightly", "organising", "exporting"];
 
   const minutes = l => Math.max(1, Math.ceil(((l.summary || "") + " " + (l.body || "")).split(/\s+/).filter(Boolean).length / 200)) + (/\[\[exposure\]\]/.test(l.body || "") ? 2 : 0) + ((l.body || "").match(/\[\[guide:/g) || []).length;
   const photoFor = l => photos.find(p => p.id === l.cover) || null;
@@ -169,10 +169,19 @@
           const cap = el("figcaption"); cap.append(el("b", null, ph.title || "Untitled")); if (ph.location) cap.append(" \u00b7 " + ph.location); f.append(im, cap); target.append(f); }
         return; }
       const gm = block.match(/^\[\[guide:([a-z]+)\]\]$/); if (gm) { target.append(guide(gm[1], lesson)); return; }
+      if (block.startsWith("### ")) { const h = el("h3"); h.innerHTML = inline(block.slice(4)); target.append(h); return; }
       if (block.startsWith("## ")) { const h = el("h2"); h.innerHTML = inline(block.slice(3)); target.append(h); return; }
       const lines = block.split("\n");
-      if (lines.every(x => /^\d+\. /.test(x.trim()))) { const ol = el("ol"); lines.forEach(x => { const li = el("li"); li.innerHTML = inline(x.trim().replace(/^\d+\.\s+/, "")); ol.append(li); }); target.append(ol); return; }
-      if (lines.every(x => /^[-*] /.test(x.trim()))) { const ul = el("ul"); lines.forEach(x => { const li = el("li"); li.innerHTML = inline(x.trim().slice(2)); ul.append(li); }); target.append(ul); return; }
+      // lists: numbered or bulleted items, with indented sub-items as a nested list
+      const ITEM = /^(\d+\.|[-*]) /, SUB = /^\s+(\d+\.|[-*]) /, MARK = /^\s*(\d+\.|[-*])\s+/;
+      if (ITEM.test(lines[0]) && lines.every(x => ITEM.test(x) || SUB.test(x))) {
+        const list = el(/^\d/.test(lines[0]) ? "ol" : "ul"); let li = null, sub = null;
+        lines.forEach(x => {
+          if (ITEM.test(x)) { li = el("li"); li.innerHTML = inline(x.replace(MARK, "")); list.append(li); sub = null; }
+          else { if (!sub) { sub = el(/^\s*\d/.test(x) ? "ol" : "ul"); li.append(sub); } const s2 = el("li"); s2.innerHTML = inline(x.replace(MARK, "")); sub.append(s2); }
+        });
+        target.append(list); return;
+      }
       if (lines.every(x => x.trim().startsWith(">"))) { const q = el("blockquote"); q.innerHTML = inline(lines.map(x => x.trim().replace(/^>\s?/, "")).join(" ")); target.append(q); return; }
       const p = el("p"); p.innerHTML = lines.map(inline).join("<br>"); target.append(p);
     });
@@ -463,6 +472,43 @@
     return box;
   }
 
+  // Colour theory: the artist's colour wheel and the four harmonies
+  function dgColourwheel(box, cap) {
+    const { svg, t, add } = diagram(box, cap, 600, 440, "The colour wheel, with a choice of colour harmonies");
+    const COLS = ["#e23b3b", "#ea6a32", "#f0952e", "#f3b62f", "#f2d73a", "#a9cc3a", "#43a95a", "#2a9a95", "#2f6fd1", "#4b4bc0", "#7a3fb3", "#b23a8c"];
+    const NAMES = ["red", "red-orange", "orange", "yellow-orange", "yellow", "yellow-green", "green", "blue-green", "blue", "blue-violet", "violet", "red-violet"];
+    const cx = 300, cy = 215, R = 190, r0 = 84;
+    const pt = (a, rad) => [cx + rad * Math.cos(a), cy + rad * Math.sin(a)];
+    const segs = COLS.map((c, i) => {
+      const a0 = (-105 + 30 * i) * Math.PI / 180, a1 = a0 + Math.PI / 6;
+      const [x0, y0] = pt(a0, R), [x1, y1] = pt(a1, R), [x2, y2] = pt(a1, r0), [x3, y3] = pt(a0, r0);
+      return add("path", { d: `M${x0} ${y0} A${R} ${R} 0 0 1 ${x1} ${y1} L${x2} ${y2} A${r0} ${r0} 0 0 0 ${x3} ${y3}Z`, fill: c, stroke: "var(--bg)", "stroke-width": 3 });
+    });
+    const marks = add("g", {});
+    const label = t(cx, cy + 7, "", "dg-t");
+    const H = {
+      comp: [[2, 8], "Complementary", "<b>Complementary: opposites.</b> Orange and blue, red and green. The strongest contrast, and each makes the other look more intense."],
+      ana: [[0, 1, 2], "Analogous", "<b>Analogous: neighbours.</b> Red, orange and yellow, like an autumn wood. Calm and unified, because nothing fights."],
+      tri: [[0, 4, 8], "Triadic", "<b>Triadic: evenly spaced.</b> Red, yellow and blue. Bold and playful, and easy to overdo, so let one colour lead."],
+      mono: [[8], "Monochromatic", "<b>Monochromatic: one colour.</b> Shades of a single hue, such as all the blues of blue hour. Quiet and simple."]
+    };
+    const set = k => {
+      const [pick, name, text] = H[k];
+      segs.forEach((g, i) => g.setAttribute("opacity", pick.includes(i) ? 1 : 0.2));
+      while (marks.firstChild) marks.firstChild.remove();
+      const ps = pick.map(i => pt((-90 + 30 * i) * Math.PI / 180, (R + r0) / 2));
+      if (ps.length > 1) marks.append(sv(k === "tri" ? "polygon" : "polyline", { points: ps.map(p => p.join(",")).join(" "), fill: "none", stroke: "var(--fg)", "stroke-width": 3 }));
+      ps.forEach(([x, y]) => marks.append(sv("circle", { cx: x, cy: y, r: 8, fill: "var(--fg)", stroke: "var(--bg)", "stroke-width": 2 })));
+      label.textContent = name;
+      svg.setAttribute("aria-label", "The colour wheel showing a " + name.toLowerCase() + " harmony: " + pick.map(i => NAMES[i]).join(", "));
+      cap.innerHTML = text;
+    };
+    t(cx, 432, "warm: red to yellow \u00b7 cool: green to violet", "dg-sub");
+    box.insertBefore(chips([["comp", "Complementary"], ["ana", "Analogous"], ["tri", "Triadic"], ["mono", "Monochromatic"]], set, "comp"), cap);
+    set("comp");
+    return box;
+  }
+
   // Seascapes: the tide through a day, and spring against neap
   function dgTides(box, cap) {
     const { t, add } = diagram(box, cap, 600, 620, "Tide height through a day, and spring tides compared with neap tides");
@@ -551,6 +597,7 @@
     if (type === "sunstar") return dgSunstar(box, cap);
     if (type === "ghosts") return dgGhosts(box, cap);
     if (type === "backup") return dgBackup(box, cap);
+    if (type === "colourwheel") return dgColourwheel(box, cap);
     const T = window.LearnTools;
     if (T && type === "focal") return T.focal(box, cap);
     if (T && type === "polariser") return T.polariser(box, cap);
@@ -1335,7 +1382,7 @@
     const hs = [...root.querySelectorAll(":scope > h2")]; if (hs.length < 6) return;
     const nav = el("nav", "toc"); nav.setAttribute("aria-label", "In this lesson"); nav.append(el("p", "eyebrow", "In this lesson"));
     const ol = el("ol");
-    hs.forEach((h, i) => { h.id = "s" + (i + 1); const b = el("button", null, h.textContent); b.type = "button";
+    hs.forEach((h, i) => { h.id = "s" + (i + 1); const b = el("button", null, h.textContent.replace(/^\d+\.\s+/, "")); b.type = "button";
       b.onclick = () => { const r = $("reader"); r.scrollTo({ top: h.getBoundingClientRect().top - r.getBoundingClientRect().top + r.scrollTop - 84, behavior: "smooth" }); };
       const li = el("li"); li.append(b); ol.append(li); });
     nav.append(ol); root.prepend(nav);
