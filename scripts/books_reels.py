@@ -16,7 +16,7 @@ score below instead (made here from scratch, so there is nothing to license).
 
 Needs numpy, Pillow and ffmpeg (the system one, or the one in the imageio-ffmpeg package).
 """
-import json, math, os, re, shutil, subprocess, sys, tempfile, wave, zlib
+import json, math, os, random, re, shutil, subprocess, sys, tempfile, wave, zlib
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -161,24 +161,45 @@ def plan(post, data):
     kind = post["type"]
     if kind not in REEL_TYPES:
         raise ValueError(f"{post['id']}: a reel needs a quote, talk or excerpt post, not '{kind}'")
+    # Per-post variation so consecutive reels don't look alike. Layout cycles by the
+    # post's position in posts.json, so neighbours in the grid always differ; the
+    # picture order rotates by how many reels this book has already had. Movement
+    # is seeded by the post id, so a preview always matches the real thing.
+    seed = zlib.crc32(post["id"].encode())
+    rng = random.Random(seed)
+    posts = data.get("posts", [])
+    position = next((i for i, p in enumerate(posts) if p.get("id") == post["id"]), None)
+    layout = (position if position is not None else seed) % 3  # 0 words high, 1 centred, 2 low
+    if position is None:
+        pic_offset = rng.randrange(8)
+    else:
+        book_reels_before = sum(1 for p in posts[:position]
+                                if p.get("book") == post["book"] and p.get("type") in REEL_TYPES)
+        pic_count = len(book.get("reel_images") or ["cover"])
+        pic_offset = (book_reels_before * 3) % pic_count
+    move_seed = rng.randrange(1000)        # shifts the push/pull and drift pattern
+    head_centre = (720, 880, 1040)[layout]
+    body_centre = (780, 940, 1100)[layout]
+    label_y = (252, 300, 348)[layout]
+    scrim_band = (0.34, 0.50, 0.64)[layout]  # darkest part of the scrim follows the words
     probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     label = post.get("label") or ("Opening lines" if kind == "excerpt" else ("From " + book["title"] if kind == "quote" else book["title"]))
-    label_layer = single(lambda d: d.text((X0, LABEL_Y), label.upper(), font=bc.font("plex-mono-500", 34), fill=ac + (255,)))
+    label_layer = single(lambda d: d.text((X0, label_y), label.upper(), font=bc.font("plex-mono-500", 34), fill=ac + (255,)))
 
     # the sentences, in order, each with its own layer
     items = []
     if kind == "talk":
         head = bc.smart(" ".join(post["headline"].split()))
-        items.append((head, text_block(probe, head, "bricolage-800", fg, 132, 66, 1.04, 880)))
+        items.append((head, text_block(probe, head, "bricolage-800", fg, 132, 66, 1.04, head_centre)))
         for c in (chunks_of(post["sub"], 8) if post.get("sub") else []):
-            items.append((c, text_block(probe, c, "source-serif-400", fg, 84, 44, 1.28, 940)))
+            items.append((c, text_block(probe, c, "source-serif-400", fg, 84, 44, 1.28, body_centre)))
     else:
         chunks = chunks_of(post["text"], 8)
         tail = (post.get("attribution") or book["title"]).upper()
         size = 80 if kind == "quote" else 70
         for i, c in enumerate(chunks):
             last = i == len(chunks) - 1
-            items.append((c, text_block(probe, c, "source-serif-400", fg, size, 42, 1.3, 940,
+            items.append((c, text_block(probe, c, "source-serif-400", fg, size, 42, 1.3, body_centre,
                                         tail if last else None, ac)))
 
     # timing: every sentence gets time to be read; the reel is squeezed only if it would run very long
@@ -201,7 +222,8 @@ def plan(post, data):
     return {
         "book": book, "theme": th, "label": label_layer, "texts": texts, "shots": shots,
         "end_at": end_at, "duration": total, "status": end_status(post, book),
-        "thumb_ms": int((end_at + 1.8) * 1000), "seed": zlib.crc32(post["id"].encode()),
+        "thumb_ms": int((end_at + 1.8) * 1000), "seed": seed,
+        "pic_offset": pic_offset, "move_seed": move_seed, "scrim_band": scrim_band,
         "starts": [x["t_in"] for x in texts],
     }
 
@@ -262,11 +284,11 @@ def prepare(path, box, focus):
     return big
 
 
-def scrim():
+def scrim(band_centre=0.5):
     """Darkening that keeps the pictures visible and the words readable: lighter at the top,
     darkest behind the words, a little lighter again at the bottom."""
     y = np.linspace(0, 1, H, dtype=np.float32)[:, None]
-    band = np.exp(-((y - 0.5) / 0.26) ** 2)
+    band = np.exp(-((y - band_centre) / 0.26) ** 2)
     keep = 0.70 - 0.30 * band
     return np.repeat(keep, W, axis=1)[:, :, None]
 
@@ -276,7 +298,8 @@ def moving(big, t, t0, t1, n):
     bw, bh = big.size
     prog = ease((t - t0) / max(0.1, t1 - t0))
     zin = n % 2 == 0
-    z = 1.0 + 0.11 * (prog if zin else 1 - prog)
+    amount = 0.07 + 0.025 * ((n // 4) % 3)   # zoom depth varies too, not just direction
+    z = 1.0 + amount * (prog if zin else 1 - prog)
     ww, wh = bw / z, bh / z
     drift = [(1, 0), (-1, 0), (0, 1), (0, -1)][n % 4]
     cx = bw / 2 + drift[0] * (bw - ww) / 2 * (prog - 0.5)
@@ -322,12 +345,12 @@ def frames(p):
     cache = {}
 
     def pic(i):
-        k = i % len(specs)
+        k = (i + p["pic_offset"]) % len(specs)   # each post starts at a different picture
         if k not in cache:
             cache[k] = prepare(*specs[k])
         return cache[k]
 
-    keep = scrim() * vignette()[:, :, None]
+    keep = scrim(p["scrim_band"]) * vignette()[:, :, None]
     shade, top = end_card(p)
     shots = p["shots"]
     total = p["duration"]
@@ -337,9 +360,9 @@ def frames(p):
         i = max(k for k, st in enumerate(shots) if st <= t + 1e-6)
         t0 = shots[i]
         t1 = shots[i + 1] if i + 1 < len(shots) else total
-        frame = moving(pic(i), t, t0, t1 + SHOT_XF, i)
+        frame = moving(pic(i), t, t0, t1 + SHOT_XF, i + p["move_seed"])
         if i > 0 and t - t0 < SHOT_XF:     # dissolve from the previous picture
-            prev = moving(pic(i - 1), t, shots[i - 1], t0 + SHOT_XF, i - 1)
+            prev = moving(pic(i - 1), t, shots[i - 1], t0 + SHOT_XF, i - 1 + p["move_seed"])
             frame = Image.blend(prev, frame, ease((t - t0) / SHOT_XF))
         arr = np.asarray(frame, dtype=np.float32) * keep
         frame = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
