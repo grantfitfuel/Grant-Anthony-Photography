@@ -1818,7 +1818,7 @@
       "question": "Sea stacks from the clifftop or from beach level: which do you prefer?",
       "lesson": "seascapes",
       "tags": "#bedruthansteps #cornwall #nationaltrust #cornishcoast #photographyguide",
-      "approved": false
+      "approved": true
     },
     {
       "id": "frost-before-the-sun",
@@ -1877,7 +1877,7 @@
       "question": "Focusing with a back button: tried it, kept it, or gave up?",
       "lesson": null,
       "tags": "#backbuttonfocus #autofocus #photographytips #learnphotography #streetphotography",
-      "approved": false
+      "approved": true
     },
     {
       "id": "check-the-edges",
@@ -1906,7 +1906,7 @@
       "question": "What is the worst thing you have found at the edge of a frame afterwards?",
       "lesson": "cropping",
       "tags": "#composition #photographytips #streetphotography #chinatown #learnphotography",
-      "approved": false
+      "approved": true
     },
     {
       "id": "january-1839",
@@ -1935,7 +1935,7 @@
       "question": "Which era of photography would you most like to have worked in?",
       "lesson": null,
       "tags": "#historyofphotography #daguerreotype #foxtalbot #photographyhistory #learnphotography",
-      "approved": false
+      "approved": true
     },
     {
       "id": "lens-hood-myth",
@@ -1968,7 +1968,7 @@
       "question": "Hood on the lens, or hood in the bag?",
       "lesson": "into-the-sun",
       "tags": "#lenshood #camerakit #photographytips #landscapephotography #namibia",
-      "approved": false
+      "approved": true
     },
     {
       "id": "challenge-hundred-steps",
@@ -1994,7 +1994,7 @@
       "question": "What did you find on your doorstep that you had walked past for years?",
       "lesson": "found-details",
       "tags": "#photochallenge #weeklychallenge #everydayphotography #photographycommunity #founddetails",
-      "approved": false
+      "approved": true
     },
     {
       "id": "goal-for-2027",
@@ -2020,7 +2020,7 @@
       "question": "What is your one photography goal for 2027?",
       "lesson": null,
       "tags": "#photographygoals #newyear #photographycommunity #learnphotography #photographers",
-      "approved": false
+      "approved": true
     },
     {
       "id": "rotten-settings",
@@ -2055,7 +2055,7 @@
       "question": "What is the slowest shutter speed you can handhold reliably?",
       "lesson": "found-details",
       "tags": "#camerasettings #shutterspeed #streetart #liverpool #photographytips",
-      "approved": false
+      "approved": true
     }
   ],
   "series": "Light, explained"
