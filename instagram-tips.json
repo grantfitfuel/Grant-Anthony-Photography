@@ -1825,29 +1825,33 @@
       "type": "tip",
       "photo": "icy-mwtqxv9kl7h",
       "kicker": "Winter",
-      "title": "Beat the sun to the frost",
+      "title": "Look down: ice makes its own patterns",
       "slides": [
         {
-          "h": "When to go",
-          "t": "Frost forms on clear, still, cold nights and looks its best at first light. It starts to melt as soon as direct sun reaches it, so shaded spots and north-facing slopes keep it longest."
+          "h": "Where to look",
+          "points": [
+            "Puddles and pond edges after a cold, still night",
+            "Ice frozen round leaves, grass or trapped bubbles",
+            "Thin ice over dark ground: the dark shows the pattern"
+          ]
         },
         {
           "h": "How to shoot it",
           "points": [
-            "Put the low sun behind the frost to make the crystals sparkle",
-            "Add +1/3 to +1 stop of exposure compensation so it stays white",
-            "Close up, try f/8 to f/11 for enough depth",
-            "Breathe away from it: warm breath melts it in seconds"
+            "Hold the camera parallel to the ice so it is sharp edge to edge",
+            "Try f/8 to f/11 close up for enough depth",
+            "Low side light shows ridges and streaks best",
+            "Pale ice can fool the meter: check the histogram"
           ]
         },
         {
-          "h": "Blue or white?",
-          "t": "Frost in shade is lit by blue sky, so it comes out blue. Keep it cool for a cold feel, or warm the white balance slightly if you want it neutral."
+          "h": "Blue or grey?",
+          "t": "Ice in shade is lit by blue sky, so it comes out blue. Keep it cool for a cold feel, or warm the white balance slightly. Either way, shoot from the edge: never walk on frozen ponds or lochs for a picture."
         }
       ],
-      "question": "Frost close up or a frozen landscape: which do you go for?",
+      "question": "Puddles, pond edges or frozen waterfalls: where do you find the best ice?",
       "lesson": "macro",
-      "tags": "#frost #winterphotography #macrophotography #icepatterns #photographytips",
+      "tags": "#icepatterns #winterphotography #abstractphotography #closeupphotography #photographytips",
       "approved": false
     },
     {
