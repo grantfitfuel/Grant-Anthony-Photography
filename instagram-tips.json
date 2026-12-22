@@ -1785,6 +1785,277 @@
       "lesson": "exporting",
       "tags": "#watermark #photocopyright #photographycommunity #photographers #newyorkcity",
       "approved": true
+    },
+    {
+      "id": "guide-bedruthan-steps",
+      "type": "tip",
+      "photo": "bedruthan-steps-mwtqxv6qzgr",
+      "kicker": "Place guide",
+      "title": "Photographing Bedruthan Steps",
+      "slides": [
+        {
+          "h": "What it is",
+          "t": "A line of giant rock stacks on the north Cornish coast between Padstow and Newquay, seen from the National Trust clifftop at Carnewas. Legend says a giant called Bedruthan used them as stepping stones, though the Trust thinks the story is a late Victorian invention."
+        },
+        {
+          "h": "Where to look",
+          "points": [
+            "The clifftop paths by the car park, for views over the stacks",
+            "Park Head, an easy walk of about a mile, for a wider view",
+            "Queen Bess Rock: named for Elizabeth I, it has since lost its head to the sea"
+          ]
+        },
+        {
+          "h": "Plan your visit",
+          "points": [
+            "No beach access: the cliff stairs have been closed since a 2019 rock fall",
+            "The cliffs are unstable, so stay on the paths and back from the edge",
+            "National Trust car park, PL27 7UW, open dawn to dusk; machines take cash only",
+            "Bus 56 (Newquay to Padstow) stops at Mawgan Porth, then walk the coast path"
+          ]
+        }
+      ],
+      "question": "Sea stacks from the clifftop or from beach level: which do you prefer?",
+      "lesson": "seascapes",
+      "tags": "#bedruthansteps #cornwall #nationaltrust #cornishcoast #photographyguide",
+      "approved": false
+    },
+    {
+      "id": "frost-before-the-sun",
+      "type": "tip",
+      "photo": "icy-mwtqxv9kl7h",
+      "kicker": "Winter",
+      "title": "Beat the sun to the frost",
+      "slides": [
+        {
+          "h": "When to go",
+          "t": "Frost forms on clear, still, cold nights and looks its best at first light. It starts to melt as soon as direct sun reaches it, so shaded spots and north-facing slopes keep it longest."
+        },
+        {
+          "h": "How to shoot it",
+          "points": [
+            "Put the low sun behind the frost to make the crystals sparkle",
+            "Add +1/3 to +1 stop of exposure compensation so it stays white",
+            "Close up, try f/8 to f/11 for enough depth",
+            "Breathe away from it: warm breath melts it in seconds"
+          ]
+        },
+        {
+          "h": "Blue or white?",
+          "t": "Frost in shade is lit by blue sky, so it comes out blue. Keep it cool for a cold feel, or warm the white balance slightly if you want it neutral."
+        }
+      ],
+      "question": "Frost close up or a frozen landscape: which do you go for?",
+      "lesson": "macro",
+      "tags": "#frost #winterphotography #macrophotography #icepatterns #photographytips",
+      "approved": false
+    },
+    {
+      "id": "back-button-focus",
+      "type": "tip",
+      "photo": "walk",
+      "kicker": "Technique",
+      "title": "Take focus off the shutter button",
+      "slides": [
+        {
+          "h": "The idea",
+          "t": "Back-button focus moves autofocus to a button on the back of the camera, often marked AF-ON. The shutter button then only takes the picture, so the camera stops refocusing every time you press it."
+        },
+        {
+          "h": "Why it helps",
+          "points": [
+            "Focus once on a still subject, recompose, then shoot as often as you like",
+            "Hold the button to track something moving; let go to lock focus",
+            "Leave the camera in continuous AF and stop switching modes"
+          ]
+        },
+        {
+          "h": "Setting it up",
+          "t": "In the custom buttons menu, give AF-ON the job of starting autofocus and set a half-press of the shutter to metering only. It feels odd at first, so practise for a week before anything that matters."
+        }
+      ],
+      "question": "Focusing with a back button: tried it, kept it, or gave up?",
+      "lesson": null,
+      "tags": "#backbuttonfocus #autofocus #photographytips #learnphotography #streetphotography",
+      "approved": false
+    },
+    {
+      "id": "check-the-edges",
+      "type": "tip",
+      "photo": "chinatown",
+      "kicker": "Composition",
+      "title": "Check the edges before you press",
+      "slides": [
+        {
+          "h": "Why the edges",
+          "t": "Your eye locks on the subject, so it misses what creeps in at the sides: a bright patch, half a person, a stray branch or sign. Those are what pull a viewer's eye out of the photograph."
+        },
+        {
+          "h": "Run round the frame",
+          "points": [
+            "Before you press, trace all four edges with your eye",
+            "Step or zoom so things are either fully in or fully out",
+            "Watch the corners for bright patches: they pull the eye"
+          ]
+        },
+        {
+          "h": "Or make them work",
+          "t": "Edges can help, too. Something solid in a corner can balance a busy frame, as the yellow posts do here."
+        }
+      ],
+      "question": "What is the worst thing you have found at the edge of a frame afterwards?",
+      "lesson": "cropping",
+      "tags": "#composition #photographytips #streetphotography #chinatown #learnphotography",
+      "approved": false
+    },
+    {
+      "id": "january-1839",
+      "type": "tip",
+      "photo": "a-hallway-to-what-once-was-mwtqxvndpkp",
+      "kicker": "History",
+      "title": "Photography was announced in January",
+      "slides": [
+        {
+          "h": "January 1839",
+          "t": "On Monday 7 January 1839, François Arago told the French Academy of Sciences about Louis Daguerre's process. On 25 January in London, William Henry Fox Talbot showed his own photogenic drawings at the Royal Institution."
+        },
+        {
+          "h": "Before that",
+          "t": "The oldest surviving camera photograph is Nicéphore Niépce's view from a window at Le Gras, made in 1827. The exposure is usually put at eight hours; a researcher who later recreated his process thought it took several days."
+        },
+        {
+          "h": "Then and now",
+          "points": [
+            "Early daguerreotypes needed several minutes, even in sunshine",
+            "A daguerreotype was a one-off; Talbot's paper negatives could make many prints",
+            "Today a phone takes a picture in a fraction of a second"
+          ]
+        }
+      ],
+      "question": "Which era of photography would you most like to have worked in?",
+      "lesson": null,
+      "tags": "#historyofphotography #daguerreotype #foxtalbot #photographyhistory #learnphotography",
+      "approved": false
+    },
+    {
+      "id": "lens-hood-myth",
+      "type": "myth",
+      "photo": "storm-over-the-dunes",
+      "kicker": "Myth",
+      "title": "A lens hood is only for sunny days",
+      "slides": [
+        {
+          "h": "The truth",
+          "t": "A hood stops light from outside the frame reaching the front of the lens. That stray light lowers contrast and causes flare on dull days too: from a bright grey sky, a street light or a window."
+        },
+        {
+          "h": "It protects as well",
+          "points": [
+            "Keeps rain and snow off the front glass",
+            "Takes the knock if you bump into something",
+            "Keeps fingers off the lens"
+          ]
+        },
+        {
+          "h": "Use it right",
+          "points": [
+            "Petal hoods must line up, or the corners darken",
+            "Reversed is for storage: turn it round to shoot",
+            "A hood made for another lens may darken the corners or do too little"
+          ]
+        }
+      ],
+      "question": "Hood on the lens, or hood in the bag?",
+      "lesson": "into-the-sun",
+      "tags": "#lenshood #camerakit #photographytips #landscapephotography #namibia",
+      "approved": false
+    },
+    {
+      "id": "challenge-hundred-steps",
+      "type": "challenge",
+      "photo": "lanterns",
+      "kicker": "Weekly challenge",
+      "title": "A hundred steps from your door",
+      "slides": [
+        {
+          "h": "The rules",
+          "points": [
+            "Every day for a week, one photograph within 100 steps of your front door",
+            "A different subject each day",
+            "Any camera, phone included",
+            "Post your best three as a carousel"
+          ]
+        },
+        {
+          "h": "Why it works",
+          "t": "With nothing famous to point at, you have to look properly: at light, colour, shapes and small details. It is also an easy habit to keep in January, when the days are short."
+        }
+      ],
+      "question": "What did you find on your doorstep that you had walked past for years?",
+      "lesson": "found-details",
+      "tags": "#photochallenge #weeklychallenge #everydayphotography #photographycommunity #founddetails",
+      "approved": false
+    },
+    {
+      "id": "goal-for-2027",
+      "type": "discussion",
+      "photo": "hunt-the-rich-mwtqxuoekof",
+      "kicker": "Discussion",
+      "title": "One photography goal for 2027",
+      "slides": [
+        {
+          "h": "Make it specific",
+          "t": "\"Get better\" is hard to measure. \"Print twelve photographs\", \"learn manual mode\" or \"shoot one place in every season\" gives you something to tick off by December."
+        },
+        {
+          "h": "A few ideas",
+          "points": [
+            "Finish one project of ten to twenty photographs",
+            "Learn one editing skill properly",
+            "Print a photograph every month",
+            "Go back to one place four times"
+          ]
+        }
+      ],
+      "question": "What is your one photography goal for 2027?",
+      "lesson": null,
+      "tags": "#photographygoals #newyear #photographycommunity #learnphotography #photographers",
+      "approved": false
+    },
+    {
+      "id": "rotten-settings",
+      "type": "settings",
+      "photo": "rotten-muzyf94ial6",
+      "kicker": "Behind the settings",
+      "title": "What 1/15 s at 35 mm means",
+      "slides": [
+        {
+          "h": "What these settings do",
+          "points": [
+            "35 mm gives a natural, slightly wide view",
+            "f/6.3 gives enough depth for a flat surface like a door",
+            "ISO 100 gives the cleanest, least noisy files",
+            "1/15 s lets in plenty of light, but shows any shake"
+          ]
+        },
+        {
+          "h": "Holding 1/15 s",
+          "t": "The old rule of thumb is 1 over the focal length: 1/35 s at 35 mm. Stabilisation stretches that, and Canon rates this lens, the EF 16-35 mm f/4L IS, at four stops."
+        },
+        {
+          "h": "To keep it sharp",
+          "points": [
+            "Brace against a wall or doorframe",
+            "Breathe out and press the button gently",
+            "Take three frames: one is often sharper",
+            "People moving through the frame will blur"
+          ]
+        }
+      ],
+      "question": "What is the slowest shutter speed you can handhold reliably?",
+      "lesson": "found-details",
+      "tags": "#camerasettings #shutterspeed #streetart #liverpool #photographytips",
+      "approved": false
     }
   ],
   "series": "Light, explained"
