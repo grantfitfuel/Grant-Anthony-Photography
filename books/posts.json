@@ -148,9 +148,13 @@
    "reel_images": [
     "cover@0.00,0.10,0.22,0.62",
     "books/reels/img-noisy-2am.jpg",
+    "books/reels/img-noisy-kitchen.jpg",
     "books/reels/img-noisy-threads.jpg",
+    "books/reels/img-noisy-train.jpg",
     "cover@0.00,0.25,0.23,0.60",
-    "books/reels/img-noisy-sea.jpg"
+    "books/reels/img-noisy-desk.jpg",
+    "books/reels/img-noisy-sea.jpg",
+    "books/reels/img-noisy-door.jpg"
    ]
   },
   "calibrated": {
