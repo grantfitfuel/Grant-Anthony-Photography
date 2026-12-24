@@ -133,7 +133,12 @@
       const s = el("div", "slide"); const img = el("img");
       setSrc(img, p, "100vw"); img.alt = ""; img.decoding = "async"; if (i > 0) img.loading = "lazy";
       img.style.objectPosition = (p.focus || "50% 50%");
-      s.append(img); box.append(s);
+      // Portrait photos are shown whole, on a blurred copy of themselves, to the right on wide screens
+      const bd = el("div", "slide-bd"); s.append(bd, img); box.append(s);
+      const tall = () => { s.classList.add("is-tall"); img.style.objectPosition = ""; if (img.currentSrc) bd.style.backgroundImage = "url(\"" + img.currentSrc + "\")"; };
+      const check = () => { const w = img.naturalWidth || p.w, h = img.naturalHeight || p.h; if (w && h && h > w * 0.95) tall(); };
+      if (p.w && p.h && p.h > p.w * 0.95) { s.classList.add("is-tall"); img.style.objectPosition = ""; }
+      if (img.complete && img.naturalWidth) check(); else img.addEventListener("load", check);
     });
     const bars = $("bars"); bars.textContent = "";
     heroSet.forEach(() => { const b = el("span"); b.append(el("i")); bars.append(b); });
