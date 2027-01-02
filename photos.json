@@ -1500,7 +1500,8 @@
       "added": "2026-10-02",
       "medium": "images/medium/chinatown.jpg",
       "mw": 1067,
-      "mh": 1600
+      "mh": 1600,
+      "instagram": true
     },
     {
       "id": "rings",
@@ -1523,7 +1524,8 @@
       "added": "2026-10-02",
       "medium": "images/medium/rings.jpg",
       "mw": 1600,
-      "mh": 1067
+      "mh": 1067,
+      "instagram": true
     },
     {
       "id": "storm-over-the-dunes",
@@ -1576,7 +1578,8 @@
       "added": "2026-10-02",
       "medium": "images/medium/lanterns.jpg",
       "mw": 1067,
-      "mh": 1600
+      "mh": 1600,
+      "instagram": true
     },
     {
       "id": "chilehaus",
@@ -1623,7 +1626,8 @@
       "added": "2026-10-02",
       "medium": "images/medium/spiral.jpg",
       "mw": 1600,
-      "mh": 1067
+      "mh": 1067,
+      "instagram": true
     },
     {
       "id": "courtyard-skylight",
@@ -1646,7 +1650,8 @@
       "added": "2026-10-02",
       "medium": "images/medium/courtyard-skylight.jpg",
       "mw": 1600,
-      "mh": 1067
+      "mh": 1067,
+      "instagram": true
     }
   ],
   "lessons": [
