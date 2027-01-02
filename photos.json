@@ -1446,7 +1446,8 @@
       "focal": "176 mm",
       "aperture": "f/10",
       "shutter": "1/160 s",
-      "iso": "ISO 100"
+      "iso": "ISO 100",
+      "instagram": true
     },
     {
       "id": "bleached",
